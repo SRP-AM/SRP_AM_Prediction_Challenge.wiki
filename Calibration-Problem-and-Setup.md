@@ -59,15 +59,15 @@ Participants are encouraged to select the material properties best suited to the
 Here we include a non-exhaustive list of potential resources.
 The first and second resources provide data for the machine used for challenge builds.
 
-1. [“Towards an integrated experimental and computational framework for large-scale metal additive manufacturing”](https://www.sciencedirect.com/science/article/pii/S0921509319308433) by Hu, et. al. \cite{hu2019towards}
-2. )[“Correlation of microstructure and mechanical properties of Metal Big Area Additive Manufacturing”](https://www.mdpi.com/2076-3417/9/4/787 by Shassere et. al. \cite{shassere2019correlation}
-3. ["Simulation of tack welding procedures in butt joint welding of plates"](http://files.aws.org/wj/supplement/WJ_1985_10_s296.pdf) by Jonsson, Karlsson and Lindgren. \cite{jonsson1985simulation}
-4. ["Numerical simulation to study the effect of tack welds and root gap on welding deformations and residual stresses of a pipe-flange joint"](https://www.sciencedirect.com/science/article/pii/S030801610500089X), by Abid and Siddique. \cite{abid2005numerical}
-5. ["Three-Dimensional finite element analysis of temperatures and stresses in a single-pass butt-welded pipe"](https://asmedigitalcollection.asme.org/pressurevesseltech/article-abstract/112/1/76/419724/Three-Dimensional-Finite-Element-Analysis-of) by Karlsson and Josefson \cite{karlsson1990three}
-6. ["Investigation on welding distortion of combined butt and T-joints with 9-mm thickness using FEM and experiment"](https://link.springer.com/content/pdf/10.1007/s00170-014-6268-7.pdf) by Manurun et. al. \cite{manurung2015investigation}
-7. ["Metal big area additive manufacturing: Process modeling and validation."](https://www.researchgate.net/profile/V_Oancea/project/Additive-Manufacturing-Process-Simulation/attachment/5960063a4cde26a9e5d096e2/AS:513608737976320@1499465274001/download/mBAAM_atScienceInTheAgeOfExperience_ChicagoMay2017.pdf?context=projectUpdateDetail) by Simunovic et. al. \cite{simunovic2017metal}
-8. ["Scaling Up Metal Additive Manufacturing Process to Fabricate Molds for Composite Manufacturing."](https://www.sciencedirect.com/science/article/pii/S2214860419303008) by Hassen, et al. \cite{hassen2020scaling}
-9. ["Effective residual stress prediction validated with neutron diffraction method for metal large-scale additive manufacturing"](https://www.sciencedirect.com/science/article/pii/S026412752100304X) by Nycz et. al. \cite{Nycz2021}
+1. [“Towards an integrated experimental and computational framework for large-scale metal additive manufacturing”](https://www.sciencedirect.com/science/article/pii/S0921509319308433) by Hu, et. al. [3]
+2. [“Correlation of microstructure and mechanical properties of Metal Big Area Additive Manufacturing”](https://www.mdpi.com/2076-3417/9/4/787) by Shassere et. al. [8]
+3. ["Simulation of tack welding procedures in butt joint welding of plates"](http://files.aws.org/wj/supplement/WJ_1985_10_s296.pdf) by Jonsson, Karlsson and Lindgren. [4]
+4. ["Numerical simulation to study the effect of tack welds and root gap on welding deformations and residual stresses of a pipe-flange joint"](https://www.sciencedirect.com/science/article/pii/S030801610500089X), by Abid and Siddique. [1]
+5. ["Three-Dimensional finite element analysis of temperatures and stresses in a single-pass butt-welded pipe"](https://asmedigitalcollection.asme.org/pressurevesseltech/article-abstract/112/1/76/419724/Three-Dimensional-Finite-Element-Analysis-of) by Karlsson and Josefson [5]
+6. ["Investigation on welding distortion of combined butt and T-joints with 9-mm thickness using FEM and experiment"](https://link.springer.com/content/pdf/10.1007/s00170-014-6268-7.pdf) by Manurun et. al. [6]
+7. ["Metal big area additive manufacturing: Process modeling and validation."](https://www.researchgate.net/profile/V_Oancea/project/Additive-Manufacturing-Process-Simulation/attachment/5960063a4cde26a9e5d096e2/AS:513608737976320@1499465274001/download/mBAAM_atScienceInTheAgeOfExperience_ChicagoMay2017.pdf?context=projectUpdateDetail) by Simunovic et. al. [9]
+8. ["Scaling Up Metal Additive Manufacturing Process to Fabricate Molds for Composite Manufacturing."](https://www.sciencedirect.com/science/article/pii/S2214860419303008) by Hassen, et al. [2]
+9. ["Effective residual stress prediction validated with neutron diffraction method for metal large-scale additive manufacturing"](https://www.sciencedirect.com/science/article/pii/S026412752100304X) by Nycz et. al. [7]
 
 
 ##  Wire and as deposited properties essentials
