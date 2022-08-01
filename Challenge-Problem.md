@@ -43,13 +43,10 @@ Use the [template files](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/t
 As with the calibration problem, challenge participants will compute temperature histories at the 10 thermocouple locations.
 Again, the optional temperature request is to calculate the temperature history (at 1 second intervals) corresponding to the approximate center of the weld pass through the sample thickness.
 The figure below serves as a visual for this additional request for the challenge problem.
+
+![challenge mid plane](https://user-images.githubusercontent.com/7451908/182247554-3b4782b5-0bc8-452a-9693-c67530d23add.jpg)
+
 As always, use the provided [template files](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/CHAL-4_TempRemoved_nodate_nospikeTemperature%26SysData.xlsx) to submit your predictions.
-\begin{figure}[h!]
-\centering
-\includegraphics[width=\textwidth]{Pictures/challenge mid plane.jpg}
-\caption{Visualization of the model result locations for the optional temperature task}
-\label{Figure: Challenge additional values}
-\end{figure}
 
 ## Residual Stress Modelling
 The measurements for the challenge problems were taken in three planes of interest as in the calibration problem.
