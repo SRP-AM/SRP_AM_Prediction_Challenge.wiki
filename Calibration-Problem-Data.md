@@ -171,4 +171,5 @@ The repository also includes visualizations of the above files in PNG format.
 # References
 
 [1] Spallation Neutron Source. Neutron Sciences Directorate, Oak Ridge National Laboratory, https://neutrons.ornl.gov/sns. 
+
 [2] Prime, Michael B., and Adrian T. DeWald. The contour method. *Practical residual stress measurement methods* 109-138, 2013.
