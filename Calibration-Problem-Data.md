@@ -1,22 +1,17 @@
 # What calibration data are provided?
 The following types of calibration data are provided. 
 Appendix \ref{App:File Tables} gives a complete index of files in the repository. 
-\begin{enumerate}
-\item Geometry
-\begin{itemize}
-    \item CAD files for: print object, base palte, mounting, build table, and locations of the thermocouples.
-    \item Common origin location for the parts (center of the build plate)
-\end{itemize}
-\item Printing log file
-\begin{itemize}
-    \item Temperature from the thermocouples 
-    \item Current and voltage (arc deposition).
-\end{itemize}
-\item Wire specifications
-\item Process parameters: welding mode (MIG)
-\item Deformation of the plate after the cooldown and release of the clamps.
-\item Format of the challenge information to be produced. 
-\end{enumerate}
+1. Geometry
+    - CAD files for: print object, base palte, mounting, build table, and locations of the thermocouples.
+    - Common origin location for the parts (center of the build plate)
+2. Printing log file
+    - Temperature from the thermocouples 
+    - Current and voltage (arc deposition).
+3. Wire specifications
+4. Process parameters: welding mode (MIG)
+5. Deformation of the plate after the cooldown and release of the clamps.
+6. Format of the challenge information to be produced. 
+
 
 In this section, we examine the data formats provided for temperature, deformation, and residual stress. 
 
@@ -24,13 +19,10 @@ In this section, we examine the data formats provided for temperature, deformati
 We first consider what we are looking to match in the calibration problem, recalling problem statement \ref{probstate: calibration}.
 The calibration task seeks to find the following data:
 \begin{enumerate}
-\item \textbf{Temperature histories at the first 10 thermocouple locations at 1s resolution}.
-\begin{itemize}
-    \item In addition to the thermocouple temperature history, participants may also simulate specific additional locations in the build that are typically reported in literature (recall section \ref{Section:Literature}). This is recommended, but optional
-    . 
-\end{itemize}
-\item \textbf{Overall edge displacements and curvature of the curl bar after clamp release}
-\item \textbf{Residual Stress}
+1. \textbf{Temperature histories at the first 10 thermocouple locations at 1s resolution}.
+    - In addition to the thermocouple temperature history, participants may also simulate specific additional locations in the build that are typically reported in literature (recall section \ref{Section:Literature}). This is recommended, but optional.
+2. \textbf{Overall edge displacements and curvature of the curl bar after clamp release}
+3. \textbf{Residual Stress}
 \end{enumerate}
 
 Use the provided spreadsheets to report the results for the specific times and locations.
@@ -43,16 +35,16 @@ Returned data in a different format will not be considered.
 Temperature data is provided as a .xlsx file.
 The first 5 rows provide background statistics for the experiment data (operator, wire, gas, etc.)
 Columns are then delineated as follows: 
-\begin{itemize}
-    \item \textbf{Column 1, Timestamp:} Timestamp data formatted as \texttt{<hour>:<minute>:<second>}
-    \item \textbf{Columns 2-13, Thermocouple \texttt{<number>}:}. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
+
+- \textbf{Column 1, Timestamp:} Timestamp data formatted as \texttt{<hour>:<minute>:<second>}
+- \textbf{Columns 2-13, Thermocouple \texttt{<number>}:}. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
     A line graph for the thermocouple readings over time is visualized in Figure \ref{Figure:Thermo Temp}
     Recall the thermocouple numbers are visualized in figure \ref{Figure:Thermo Num}. 
-    \item \textbf{Column 14, Weld Voltage:} Continuous data, measured in V
-    \item \textbf{Column 15, Weld Current:} Continuous data, Measured in A
-    \item \textbf{Column 16, Weld on;} Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled in figure \ref{Figure: Weld off}
-    \item \textbf{Column 17-19, \texttt{<axis>} Position:} Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the visualization in figure \ref{Figure:System geometry}.
-\end{itemize}
+- \textbf{Column 14, Weld Voltage:} Continuous data, measured in V
+- \textbf{Column 15, Weld Current:} Continuous data, Measured in A
+- \textbf{Column 16, Weld on;} Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled in figure \ref{Figure: Weld off}
+- \textbf{Column 17-19, \texttt{<axis>} Position:} Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the visualization in figure \ref{Figure:System geometry}.
+
 
 \begin{figure}[h!]
 \centering
@@ -178,32 +170,30 @@ This type of data is visualized in figure \ref{Figure: ContY0}
 The residual stress data for the calibration task is contained in Residual Stress $\_$calibration sample.xlsx.
 
 This dataset is split into multiple spreadsheet tabs as follows:
-\begin{itemize}
-    \item \path{Calibration Central (Y=0)_ND}
-    \item \path{Calibration Central (Y=0)_Cont}
-    \item \path{Calibration left (Y=-125)_ND}
-    \item \path{Calibration left(Y=-125)_Cont}
-    \item \path{Calibration right(Y=125)_ND}
-    \item \path{Calibration RS Locations}
-\end{itemize}
+- \path{Calibration Central (Y=0)_ND}
+- \path{Calibration Central (Y=0)_Cont}
+- \path{Calibration left (Y=-125)_ND}
+- \path{Calibration left(Y=-125)_Cont}
+- \path{Calibration right(Y=125)_ND}
+- \path{Calibration RS Locations}
+
 Here \path{ND} indicates data extracted via neutron diffraction and \path{Cont} indicates data extracted via the contour method.
 For the neutron diffraction data, we have the following column structure:
-\begin{itemize}
-    \item \textbf{Column 1, X(mm)}: Integer data, the X position in mm. Measurements were taken in intervals of 5 mm between -20 and 20mm. 
-    \item \textbf{Column 2, Y(mm)}: Integer data, the Y position in mm. This value is constant, since each page in the document corresponds to a single Y plane. 
-    \item \textbf{Column 3, Z(mm)}: Integer data, the Z position in mm. Measurements were taken at the following points: $Z \in \{-2, 1, 3, 5, 7\}$.
-    \item \textbf{Column 4, Sigma XX (MPA)}: Continuous data, the measured residual stress in the X direction, taken in megapascals.  
-    \item \textbf{Column 5, Sigma YY (MPA)}: Continuous data, the measured residual stress in the Y direction, taken in megapascals.  
-    \item \textbf{Column 6, Sigma ZZ (MPA)}: Continuous data, the measured residual stress in the Z direction, taken in megapascals.  
-\end{itemize}
+
+- \textbf{Column 1, X(mm)}: Integer data, the X position in mm. Measurements were taken in intervals of 5 mm between -20 and 20mm. 
+- \textbf{Column 2, Y(mm)}: Integer data, the Y position in mm. This value is constant, since each page in the document corresponds to a single Y plane. 
+- \textbf{Column 3, Z(mm)}: Integer data, the Z position in mm. Measurements were taken at the following points: $Z \in \{-2, 1, 3, 5, 7\}$.
+- \textbf{Column 4, Sigma XX (MPA)}: Continuous data, the measured residual stress in the X direction, taken in megapascals.  
+- \textbf{Column 5, Sigma YY (MPA)}: Continuous data, the measured residual stress in the Y direction, taken in megapascals.  
+- \textbf{Column 6, Sigma ZZ (MPA)}: Continuous data, the measured residual stress in the Z direction, taken in megapascals.  
 
 For the contour method data, we have the following column structure:
-\begin{itemize}
-    \item \textbf{Column 1, X(mm)}: Continuous data, the X position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate. 
-    \item \textbf{Column 2, Y(mm)}: Continuous data, the Y position in mm. This value is constant, as in the neutron diffraction data. 
-    \item \textbf{Column 3, Z(mm)}: Continuous data, the Z position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate. 
-    \item \textbf{Column 4, Sigma YY (MPA)}: Continuous data, the measured residual stress in the Y direction, taken in megapascals.  
-\end{itemize}
+
+- \textbf{Column 1, X(mm)}: Continuous data, the X position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate. 
+- \textbf{Column 2, Y(mm)}: Continuous data, the Y position in mm. This value is constant, as in the neutron diffraction data. 
+- \textbf{Column 3, Z(mm)}: Continuous data, the Z position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate. 
+- \textbf{Column 4, Sigma YY (MPA)}: Continuous data, the measured residual stress in the Y direction, taken in megapascals.  
+
 
 The final tab in the file--\path{Calibration RS Locations}--provides a template for reporting the calculated residual stress problem for the calibration problem.
 
@@ -212,29 +202,29 @@ The final tab in the file--\path{Calibration RS Locations}--provides a template 
 ## Simulation Support (Optional)
 ### File line format
 The format of the file line is as follows: 
-\begin{enumerate}
-    \item Time (sec) of the event.
-    \item X-coordinate (mm) of the event
-    \item Y-coordinate (mm) of the event
-    \item Z-coordinate (mm) of the event
-    \item Power (currently, the value is given as $\_$POWER$\_$). This value has to be replaced by the actual value used in the simulation.
-\end{enumerate}
+
+1. Time (sec) of the event.
+2. X-coordinate (mm) of the event
+3. Y-coordinate (mm) of the event
+4. Z-coordinate (mm) of the event
+5. Power (currently, the value is given as $\_$POWER$\_$). This value has to be replaced by the actual value used in the simulation.
+
 For the time between the events, the location is linearly interpolated. The Power field is not interpolated and presents the value at the specified time. 
 Value from the previous time event is assumed until is changed by a new event. 
 The file can be used to simplify the simulation process. 
 Power greater than zero indicates deposition and heat source, while power equal to zero indicates printing pause and tool re-position. 
 
 The following files are available for visualization of the wire deposition. 
-\begin{itemize}
-    \item Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.obj: Wavefront OBJ format 
-    \item Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.mesh: Medit mesh format
-\end{itemize}
+
+- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.obj: Wavefront OBJ format 
+- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.mesh: Medit mesh format
+
 The path from the GCODE files is extruded using ellipsoidal cross section. 
 These files \emph{are not} supposed to be used for the modeling. 
 
 The repository also includes visualizations of the above files in PNG format. 
-\begin{itemize}
-    \item Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.000.png
-    \item Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.001.png
-    \item Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.002.png
-\end{itemize}
+
+- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.000.png
+- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.001.png
+- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.002.png
+
