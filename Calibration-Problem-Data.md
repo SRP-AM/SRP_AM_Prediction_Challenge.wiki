@@ -38,11 +38,11 @@ Columns are then delineated as follows:
 
 - **Column 1, Timestamp:** Timestamp data formatted as <hour>:<minute>:<second>
 - **Columns 2-13, Thermocouple <number>:**. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
-    A line graph for the thermocouple readings over time is visualized below.
+    A line graph for the thermocouple readings over time is visualized [below](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-Data#thermocouple-readings-over-time).
     Thermocouple numbers are visualized [here](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#temperature).
 - **Column 14, Weld Voltage:** Continuous data, measured in V
 - **Column 15, Weld Current:** Continuous data, Measured in A
-- **Column 16, Weld on:** Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled in figure \ref{Figure: Weld off}
+- **Column 16, Weld on:** Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled [below](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-Data#weld-onoff-periods-over-time)
 - **Column 17-19, <axis> Position:** Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the [curl bar coordinate system](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-coordinate-system) and [system geometry](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#system-geometry).
 
 ### Thermocouple readings over time
@@ -81,12 +81,12 @@ Predictions should be returned as the third column of [DeformationMapsCal.xlsx](
 ### Deformation Matching Example
 
 ## Residual Stress Data
-### Methods
 
 Residual stress data were obtained using two key methods: [Neutron diffraction](https://neutrons.ornl.gov/sns) (SNS, Vulcan beam) \cite{NDornl} and the [Contour method](https://www.lanl.gov/contour/)
 \cite{Contref}.
 
-For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm as visualized below.
+### Neutron Diffraction
+For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm as shown below.
 
 ![Neutron diffraction data location](https://user-images.githubusercontent.com/7451908/182231168-969ee513-874c-4c7c-abdd-fbea2bba40a8.jpg)
 
@@ -99,9 +99,10 @@ The stresses are volume averaged over this volume.
 ![Cal_NDY0ZZ](https://user-images.githubusercontent.com/7451908/182231225-42c9c64f-9f62-473f-a554-6172fcff12d2.jpg)
 
 
-Figure \ref{Figure: NDY0} shows the Neutron Diffraction derived residual stresses in the $Y=0$ plane.
+The figures about visualize the Neutron Diffraction derived residual stresses in the $Y=0$ plane.
 This highlights the grid measurements and rigid structure of the neutron diffraction derived data, and gives a clear comparison between the stresses in each direction.
 
+### Contour Method
 The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below.
 
 ![contour method](https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg)
