@@ -215,4 +215,36 @@ This is an important distinction between the calibration problem and the challen
 <img src=https://user-images.githubusercontent.com/7451908/182221830-602f8e2a-db8e-4dce-a23b-2f554b9d4361.jpg width="800">
 
 # References
+[1] M Abid and M Siddique. Numerical simulation to study the effect of tack welds and root gap on welding deformations and residual stresses of a pipe-flange joint. *International Journal of Pressure Vessels and Piping*, 82(11):860–871, 2005.
+
+[2] Ahmed Arabi Hassen, Mark Noakes, Peeyush Nandwana, Seokpum Kim, Vlastimil Kunc, Uday Vaidya, Lonnie Love, and Andrzej Nycz. Scaling up metal additive manufacturing process to fabricate molds for composite manufacturing. *Additive Manufacturing*, 32:101093, 2020.
+
+[3] Xiaohua Hu, Andrzej Nycz, Yousub Lee, Benjamin Shassere, Srdjan Simunovic, Mark
+Noakes, Yang Ren, and Xin Sun. Towards an integrated experimental and computational
+framework for large-scale metal additive manufacturing. *Materials Science and
+Engineering: A*, 761:138057, 2019.
+
+[4] Mikael Jonsson, Lennart Karlsson, and Lars-Erik Lindgren. Simulation of tack welding
+procedures in butt joint welding of plates. *Welding Journal*, 64(10):296–301, 1985.
+
+[5] RI Karlsson and BL Josefson. Three-dimensional finite element analysis of temperatures
+and stresses in a single-pass butt-welded pipe. 1990.
+
+[6] Yupiter HP Manurung, Mohd Shahar Sulaiman, Sunhaji Kiyai Abas, Ghalib Tham,
+and Esa Haruman. Investigation on welding distortion of combined butt and t-joints
+with 9-mm thickness using fem and experiment. *The International Journal of Advanced
+Manufacturing Technology*, 77(5-8):775–782, 2015.
+
+[7] Andrzej Nycz, Yousub Lee, Mark Noakes, Deo Ankit, Christopher Masuo, Srdjan
+Simunovic, Jeff Bunn, Lonnie Love, Victor Oancea, Andrew Payzant, and Chris M.
+Fancher. Effective residual stress prediction validated with neutron diffraction method
+for metal large-scale additive manufacturing. *Materials and Design*, 205:109751, 2021.
+
+[8] Benjamin Shassere, Andrzej Nycz, Mark W Noakes, Christopher Masuo, and Niyanth
+Sridharan. Correlation of microstructure and mechanical properties of metal big area
+additive manufacturing. *Applied Sciences*, 9(4):787, 2019.
+
+[9] Srdjan Simunovic, Andrzej Nycz, M Noakes, Charlie Chin, and Victor Oancea. Metal
+big area additive manufacturing: Process modeling and validation. In NAFEMS World
+Congress, volume 2017, 2017.
 
