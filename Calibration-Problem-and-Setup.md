@@ -71,8 +71,8 @@ The first and second resources provide data for the machine used for challenge b
 9. ["Effective residual stress prediction validated with neutron diffraction method for metal large-scale additive manufacturing"](https://www.sciencedirect.com/science/article/pii/S026412752100304X) by Nycz et. al. \cite{Nycz2021}
 
 
-##  Wire and as deposited properties essentials}
-Table \ref{Table:Wire and AD} gives an overview of the wire and as-deposited properties.
+##  Wire and as deposited properties essentials
+The following table gives an overview of the wire and as-deposited properties.
 Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS A5.18/A5.18M.
 
 
@@ -87,10 +87,6 @@ Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS
 | Yield Strength MPa | 360 ± 7 MPa	| Steady state, isotropic|
 | Tensile Strength |	475 ± 4 MPa	| Steady state, isotropic|
 
-\caption{Wire and As Deposited Properties and Notes}
-
-
-
 Note that more details on "as printed" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
 
 ##  Temperature-dependent mechanical properties
@@ -100,7 +96,7 @@ However, in that sudy, the same temperature-dependent properties appear to have 
 For the current challenge, a limited number of tensile tests were performed at three temperatures on tensile bars extracted from the as-printed material.
 The tensile axis of the specimens was aligned along the long-axis of the printed calibration structure, perpendicular to the build direction.
 Here we provide limited data for tensile bars extracted from both the Calibration weldment and from the Challenge weldment.
-Since the deposition conditions (specifically the scan path) were different for the two geometries, we note in table \ref{Table:Tensile Bar Data} the differences in tensile behavior.
+Since the deposition conditions (specifically the scan path) were different for the two geometries, we note in the following table the differences in tensile behavior.
 
 ### Limited Tensile Bar Data
 
@@ -156,15 +152,10 @@ During this project the *open loop* mode was used.
 A visual of the clamping and base plate set up is included here.
 Note that this figure is not exact, and precise clamping geometry is provided in the CAD repository.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.9\textwidth]{Pictures/clamping base plate.png}
-\caption{Visual of the base plate and clamping}
-\label{Figure:clamp base}
-\end{figure}
+![Uploading clamping base plate.png…]()
 
-Note that the base plate dimensions are: 0.5” thick, 24” long, 4” wide.
-Recall figure \ref{Figure:Basic dimensions} visualizes the dimensions of the base plate and curl bar (in mm).
+The base plate dimensions are: 0.5” thick, 24” long, 4” wide.
+Recall our [previous visualization](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-dimensions) of the dimensions of the base plate and curl bar (in mm).
 A blanket was used to insulate the plate from the table, with specifications  provided.
 The clamping was done all around the base plate, with the bolts tightened to 30ft*lb of torque.
 The repository includes the following relevant files: [the models for the clamps ("CLAMP.SLDPRT")](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/CAD/CalTask/ModelledAfterPrinting/Accessories/CLAMP.SLDPRT), a [model of the underlying table](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledAfterPrinting/Table%20Assembly), and [camera pictures of the actual setup](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/Pictures).
@@ -204,19 +195,20 @@ Below is an example of a deformed plate.
 
 # Slicing/Toolpath
 For the calibration problem, the printed curl bar has four layers of even thickness.
-Each layer is approximately 2.3mm of nominal thickness (recall the approximate dimensions of the completed curl bar in figure \ref{Figure:Basic shape}).
-Each layer has 1 path of continuous deposition, called a *bead*}.
+Each layer is approximately 2.3mm of nominal thickness (recall [the approximate dimensions of the completed curl bar](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-dimensions) above).
+Each layer has 1 path of continuous deposition, called a *bead*.
 Here, the distance from bead center to bead center is 4.5mm, as below.
-We also give the approximate bead dimensions on a cold plate.
 
 ![bead dimensions](https://user-images.githubusercontent.com/7451908/182221933-a451e269-51de-4d37-bb14-aa38d4463141.jpg)
+
+We also give the approximate bead dimensions on a cold plate.
 ![center to center bead](https://user-images.githubusercontent.com/7451908/182221962-b939eb53-cc25-49f0-966d-ffd7e39cc01f.png)
 
 The figure below outlines the planned material deposition patterns, or bead patterns, for each layer.
 The yellow bead indicates the starting bead for the layer.
 Note that the path direction changes from layer to layer.
-The bead deposition pattern is called *infill}--this term is used in the remaining discussion.
-For the calibration case, each layer has 10 *long} segments (the deposition pattern fills the length of the curl bar).
+The bead deposition pattern is called *infill*--this term is used in the remaining discussion.
+For the calibration case, each layer has 10 *long* segments (the deposition pattern fills the length of the curl bar).
 This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see section \ref{Section: Challenge Overview}).
 [The G-code](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing/STL_GCode) (XYZ coordinate description) is included in [CAD/CalTask/ModelledForSlicing](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing)
 
