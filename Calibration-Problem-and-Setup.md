@@ -1,0 +1,295 @@
+# Calibration Problem and Setup
+
+**Problem Statement:** *Given all the input and output data, create a model/simulation that would match the provided results. Data to be matched are:*
+
+1. Temperature histories
+2. Displacements and deformations
+3. Residual Stress
+
+This will serve as a calibration for the challenge problem (see Chapter \ref{Chapter:Challenge}).
+
+
+## Geometry
+### Calibration Geometry
+The calibration problem geometry is known as a *curl bar*.  
+It consists of a long sheet of material with one axis significantly longer than the others.
+The purpose of this shape is to magnify the distortion in one direction and allow for direct measurements with classic shop tools.
+
+The shape printed on a base plate is shown in the figure below:
+
+![Basic Curl Bar](https://user-images.githubusercontent.com/7451908/182220100-e88222d4-b667-4eb1-9f06-6c7521eaa78e.png)
+
+The location of this printed zone is symmetric with respect to the build plate.
+The entire measurement data set is provided for the computational model calibration.
+
+### Curl Bar Dimensions
+![curl bar dimensions](https://user-images.githubusercontent.com/7451908/182220210-859b88ff-9372-4f32-9913-5cff81bfbe89.jpg)
+
+Approximate dimensions are shown in the figure above. 
+The printed zone (red) size is approximately $10\times 48\times 503$ mm.
+The base plate is approximately $12.70 \times 101.60 \times 600.00$ mm.
+
+### Curl Bar Coordinate System
+The origin for the system geometry is located on the top center of the base plate.
+This coordinate system is visualized below:
+
+![origin point](https://user-images.githubusercontent.com/7451908/182220299-552a2e0b-c802-41c9-bacd-81d938423179.jpg)
+![coordinate directions](https://user-images.githubusercontent.com/7451908/182220317-a4993895-832e-40ff-b649-50ca9cc4599e.jpg)
+
+### System Geometry.
+Below we present an overview of the system geometry.
+Note that more detailed geometry information is provided in the [CAD models repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask) (for example, the number of clamps is different).
+
+![system geometry](https://user-images.githubusercontent.com/7451908/182220971-39a284d8-5de1-4aea-940d-1137f462ded6.jpg)
+
+
+## Materials
+###  Overview
+
+- **Feedstock Material**:
+  - Material: ER70S6 Lincoln electric wire (specifically - L59 by Lincoln nomenclature).
+  - Diameter: 0.045”.
+
+  The corresponding document is in the repository or available [here](http://www.lincolnelectric.com/assets/global/products/consumable_miggmawwires-superarc-superarcl-59/c4104.pdf).
+
+- **Base Plate Material:** ASTM A108, note that additional tensile test data is available in the repository.
+- **Table Material:** ASTM A36
+- **Support Bars Material:** ASTM A108
+- **Toe Clamping Material:** Steel
+- **Welding Blanket Material:** Carbon fiber. Specific material files [in the repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Other/WeldBlanket.pdf).
+
+###  Literature}
+\label{Section:Literature}
+Participants are encouraged to select the material properties best suited to their analysis method.
+Here we include a non-exhaustive list of potential resources.
+The first and second resources provide data for the machine used for challenge builds.
+
+1. [“Towards an integrated experimental and computational framework for large-scale metal additive manufacturing”](https://www.sciencedirect.com/science/article/pii/S0921509319308433) by Hu, et. al. \cite{hu2019towards}
+2. )[“Correlation of microstructure and mechanical properties of Metal Big Area Additive Manufacturing”](https://www.mdpi.com/2076-3417/9/4/787 by Shassere et. al. \cite{shassere2019correlation}
+3. ["Simulation of tack welding procedures in butt joint welding of plates"](http://files.aws.org/wj/supplement/WJ_1985_10_s296.pdf) by Jonsson, Karlsson and Lindgren. \cite{jonsson1985simulation}
+4. ["Numerical simulation to study the effect of tack welds and root gap on welding deformations and residual stresses of a pipe-flange joint"](https://www.sciencedirect.com/science/article/pii/S030801610500089X), by Abid and Siddique. \cite{abid2005numerical}
+5. ["Three-Dimensional finite element analysis of temperatures and stresses in a single-pass butt-welded pipe"](https://asmedigitalcollection.asme.org/pressurevesseltech/article-abstract/112/1/76/419724/Three-Dimensional-Finite-Element-Analysis-of) by Karlsson and Josefson \cite{karlsson1990three}
+6. ["Investigation on welding distortion of combined butt and T-joints with 9-mm thickness using FEM and experiment"](https://link.springer.com/content/pdf/10.1007/s00170-014-6268-7.pdf) by Manurun et. al. \cite{manurung2015investigation}
+7. ["Metal big area additive manufacturing: Process modeling and validation."](https://www.researchgate.net/profile/V_Oancea/project/Additive-Manufacturing-Process-Simulation/attachment/5960063a4cde26a9e5d096e2/AS:513608737976320@1499465274001/download/mBAAM_atScienceInTheAgeOfExperience_ChicagoMay2017.pdf?context=projectUpdateDetail) by Simunovic et. al. \cite{simunovic2017metal}
+8. ["Scaling Up Metal Additive Manufacturing Process to Fabricate Molds for Composite Manufacturing."](https://www.sciencedirect.com/science/article/pii/S2214860419303008) by Hassen, et al. \cite{hassen2020scaling}
+9. ["Effective residual stress prediction validated with neutron diffraction method for metal large-scale additive manufacturing"](https://www.sciencedirect.com/science/article/pii/S026412752100304X) by Nycz et. al. \cite{Nycz2021}
+
+
+###  Wire and as deposited properties essentials}
+Table \ref{Table:Wire and AD} gives an overview of the wire and as-deposited properties.
+Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS A5.18/A5.18M.
+
+\begin{table}[h!]
+\centering
+\arrayrulecolor{white}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{p{5cm}| p{6cm}|p{5cm}}
+\rowcolor{teal!40!}
+**Property** & **Values** &  **Notes**\\ \hline
+\rowcolor{teal!10!} Yield Strength MPa (ksi) & 460(67) & 90\% Ar/10\% C02\\
+\rowcolor{teal!20!} Tensile Strength & 570(83) & 90\% Ar/10\% C02\\
+\rowcolor{teal!10!} Elongation \% &	25 & \\
+\rowcolor{teal!20!} Composition &	0.06-0.15\% C, 1.40-1.85\% Mn, 0.80-1.15\% Si, 0.035\% S max, 0.025\% P max, 0.50\% Cu max, 0.15\% Mo max, 0.03\% V max & \\
+\rowcolor{teal!10!} Density lb/in3 & 0.283 & \\
+\rowcolor{teal!40!} \multicolumn{3}{c}{**As printed properties}}\\ \hline
+\rowcolor{teal!10!} Yield Strength MPa & 360 ± 7 MPa	& Steady state, isotropic\\
+\rowcolor{teal!20!} Tensile Strength &	475 ± 4 MPa	& Steady state, isotropic\\
+\end{tabular}
+\caption{Wire and As Deposited Properties and Notes}
+\label{Table:Wire and AD}
+\end{table}
+
+
+
+|**Property** | **Values** | **Notes**|
+|------------|------------|------------|
+| Yield Strength MPa (ksi) | 460(67) | 90\% Ar/10\% C02|
+| Tensile Strength | 570(83) | 90\% Ar/10\% C02|
+| Elongation \% |	25 | |
+| Composition |	0.06-0.15\% C, 1.40-1.85\% Mn, 0.80-1.15\% Si, 0.035\% S max, 0.025\% P max, 0.50\% Cu max, 0.15\% Mo max, 0.03\% V max | |
+| Density lb/in3 | 0.283 | |
+|<td colspan=1> **As printed properties** |
+| Yield Strength MPa | 360 ± 7 MPa	| Steady state, isotropic|
+| Tensile Strength |	475 ± 4 MPa	| Steady state, isotropic|
+
+\caption{Wire and As Deposited Properties and Notes}
+
+
+
+Note that more details on "as printed" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
+
+###  Temperature-dependent mechanical properties}
+Temperature dependent true-stress/true-strain constitutive data was reported in a previously published simulation study on the same ORNL Big Area Additive Manufacturing process using the same L59 Lincoln Feed wire (ER70S7 by AWS) \cite{Nycz2021}.
+However, in that sudy, the same temperature-dependent properties appear to have been used for the printed wall, the base plate, and the table.
+
+For the current challenge, a limited number of tensile tests were performed at three temperatures on tensile bars extracted from the as-printed material.
+The tensile axis of the specimens was aligned along the long-axis of the printed calibration structure, perpendicular to the build direction.
+Here we provide limited data for tensile bars extracted from both the Calibration weldment and from the Challenge weldment.
+Since the deposition conditions (specifically the scan path) were different for the two geometries, we note in table \ref{Table:Tensile Bar Data} the differences in tensile behavior.
+
+Corresponding strain-stress curves are visualized in figure \ref{fig: stress_strain}, and the original data is included in [WAAM Results revBLB.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/ResidualStress/CalTask/WAAM%20Results%20revBLB.xlsx).
+
+Limited Tensile Bar Data
+
+|**Sample name** | **Area (mm^2)**| **Temp (C)** |	**UTS (MPa)** | **Gauge Width (mm)**	| **Gauge Thickness (mm)** | **Extensometer Length (mm)**|
+|--|--|--|--|--|--|--|
+| Calibration RT | 11.83 | 27 | 636.58 | 5.97 | 1.98 | 30.22|
+|Challenge RT | 11.83 | 27 | 532.47 | 5.95 | 1.99 | 30.97|
+ |Calibration 200C | 11.78 | 200 | 604.32 | 5.94 | 1.98 | 31.68|
+ |Challenge 200C | 11.83 | 200 | 527.32 | 5.97 | 1.98 | 31.81|
+ |Calibration 400C | 11.99 | 400 | 520.38 | 5.96 | 2.01 | 26.94|
+ |Challenge 400C | 11.63 | 400 | 463.68 | 5.97 | 1.95 | 32.30|
+ |Challenge 550C | 11.77 | 550 | 257.26 | 5.99 | 1.96 | 32.02|
+
+
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.8\textwidth]{Pictures/tensile_data.jpg}
+\caption{Visualization of the stress/strain curves for the extracted tensile bars.}
+\label{fig: stress_strain}
+\end{figure}
+
+The team thanks Dr. Jay Caroll and Todd Huber for providing this experimental data.
+
+
+## Printing System MBAAM
+
+###  Overview:
+
+- **Equipment:** The samples were printed using ORNL’s MBAAM (Metal Big Area Additive Manufacturing)  prototype machine. MBAAM is a GMAW (MIG) based deposition process using a 6 degree of freedom robotic arm, a modified welder, and advanced software to create parts.
+- **Linear Deposition Rate (arm speed):** 16”/min
+- **Wire feed speed:** 200”/min
+- **Shielding gas:** Ar/CO2 (98/2\%)
+- **Welding mode:** STT (Surface Tension Transfer) synergic. Exact settings in the repository.
+
+- **Slicing Software:** MBAAM uses in house  created software for path creation (ORNL Slicer). It accepts STL geometry  and outputs G-Code–based deposition path.
+- **Units:** This project uses units native to the hardware/software. Any conversions should be done by the participants on their own.
+
+
+###  System control modes:
+The system can operate in **constant deposition rate** (open loop) or **compensation mode** (closed loop).
+For the latter, it adjusts its deposition rate in real time to compensate for material flow, slicing inaccuracies, temperature expansion or deformations to deliver the required geometry.
+During this project the *open loop* mode was used.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.8\textwidth]{Pictures/vertical torch.jpg}
+\caption{Visualization of the torch orientation}
+\label{Figure:vertical torch}
+\end{figure}
+
+###  Hardware:
+- **Power Source:** Lincoln Electric Power Wave R450
+- **Torch:** Swanneck WH652T STD 22D S22645 523
+- **Torch orientation:** Vertical (see figure \ref{Figure:vertical torch}).
+- **Wire stickout:** 12mm (distance from the torch tip to the end  of the wire). This value is maintained constant throughout the process.
+- **Robot:** ABB 2600
+- **DAQ system:** NI CRIO 9035
+
+
+## Clamping and base plate
+A visual of the clamping and base plate set up is included in Figure \ref{Figure:clamp base}.
+Note that this figure is not exact, and precise clamping geometry is provided in the CAD repository.
+
+Here, the base plate dimensions are: 0.5” thick, 24” long, 4” wide.
+Recall figure \ref{Figure:Basic dimensions} visualizes the dimensions of the base plate and curl bar (in mm).
+A blanket was used to insulate the plate from the table, with specifications  provided.
+The clamping was done all around the base plate, with the bolts tightened to 30ft*lb of torque.
+The repository includes the following relevant files: the models for the clamps ("CLAMP.SLDPRT"), a model of the underlying table, and camera pictures of the actual setup.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.9\textwidth]{Pictures/clamping base plate.png}
+\caption{Visual of the base plate and clamping}
+\label{Figure:clamp base}
+\end{figure}
+
+## Instrumentation
+###  Temperature
+For temperature data, the setup had 10 thermocouples: 4 thermocouples on each long side and 1 on each short side as pictured in figure \ref{Figure:Thermo loc}.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.8\textwidth]{Pictures/thermocouple locations.png}
+\caption{Thermocouple locations}
+\label{Figure:Thermo loc}
+\end{figure}
+
+Two additional thermocouples were included: one for the table and one for the ambient air.
+This results in a total of 12 thermocouples, numbered as in figure \ref{Figure:Thermo Num}.
+These thermocouples were firmly mounted with a screw, again as depicted in \ref{Figure:Thermo Num}.
+A [CAD file](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/CAD/CalTask/ModelledAfterPrinting/Accessories/Thermocouple.SLDPRT) with the exact thermocouple locations is included in the repository.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.8\textwidth]{Pictures/thermocouple numbering.jpg}
+\caption{Thermocouple Numbering}
+\label{Figure:Thermo Num}
+\end{figure}
+
+The temperatures, deposition starts, and stops were recorded at 1s resolution.
+Thermal blankets cover the wires and the support plates and extend to the edge of the build plate; see figure \ref{fig:thermal blanket} for reference.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=.7\textwidth, angle=180]{Pictures/BeforeDepositionJul 31, 10 49 29 AM.jpg}
+\caption{Print Bed Coverage with Welding Blankets}
+\label{fig:thermal blanket}
+\end{figure}
+
+###  Power
+For this setup, one can assume constant power as it does not fluctuate significantly.
+For the temperature data, power was logged indirectly (via the current and voltage) at one second intervals.
+
+
+###  Deformation
+Deformations/warping were recorded after clamp release.
+A graph of the resulting curvature is provided in the repository.
+Figure \ref{Figure:warp} provides an example of a deformed plate.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth]{Pictures/warp.jpg}
+\caption{Example of warping after clamp release}
+\label{Figure:warp}
+\end{figure}
+
+## Slicing/Toolpath
+For the calibration problem, the printed curl bar has four layers of even thickness.
+Each layer is approximately 2.3mm of nominal thickness (recall the approximate dimensions of the completed curl bar in figure \ref{Figure:Basic shape}).
+Each layer has 1 path of continuous deposition, called a *bead}.
+Here, the distance from bead center to bead center is 4.5mm, as in figure \ref{Fig: Bead distance}.
+Figure \ref{Fig: Bead dimensions} gives the approximate bead dimensions on a cold plate.
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}[c]{.45\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Pictures/bead dimensions.jpg}
+\caption{Typical single bead dimensions (cold plate)}
+\label{Fig: Bead dimensions}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{.45\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Pictures/center to center bead.png}
+\caption{Center to center bead distance}
+\label{Fig: Bead distance}
+\end{minipage}
+\end{figure}
+
+Figure \ref{Figure: Calibration layers} outlines the planned material deposition patterns, or bead patterns, for each layer.
+The yellow bead indicates the starting bead for the layer.
+Note that the path direction changes from layer to layer.
+The bead deposition pattern is called *infill}--this term is used in the remaining discussion.
+For the calibration case, each layer has 10 *long} segments (the deposition pattern fills the length of the curl bar).
+This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see section \ref{Section: Challenge Overview}).
+[The G-code](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing/STL_GCode) (XYZ coordinate description) is included in [CAD/CalTask/ModelledForSlicing](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing)
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth]{Pictures/Calibration layers.jpg}
+\caption{Four layers of print geometry. Layer 1 is the top, layer 4 is the bottom.}
+\label{Figure: Calibration layers}
+\end{figure}
