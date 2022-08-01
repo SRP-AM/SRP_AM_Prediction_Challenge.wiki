@@ -25,8 +25,8 @@ Approximate dimensions are shown in the figure above. The printed zone (red) siz
 The origin for the system geometry is located on the top center of the base plate.
 This coordinate system is visualized below:
 
-![origin point](https://user-images.githubusercontent.com/7451908/182220299-552a2e0b-c802-41c9-bacd-81d938423179.jpg)
-![coordinate directions](https://user-images.githubusercontent.com/7451908/182220317-a4993895-832e-40ff-b649-50ca9cc4599e.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182220299-552a2e0b-c802-41c9-bacd-81d938423179.jpg width=500>
+<img src=https://user-images.githubusercontent.com/7451908/182220317-a4993895-832e-40ff-b649-50ca9cc4599e.jpg width=500>
 
 ## System Geometry.
 Below we present an overview of the system geometry.
