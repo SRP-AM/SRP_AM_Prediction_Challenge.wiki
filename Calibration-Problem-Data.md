@@ -51,7 +51,7 @@ Columns are then delineated as follows:
 ![Cal_Temp_Weld](https://user-images.githubusercontent.com/7451908/182230737-363fbbb8-b4df-497a-a703-8bfa985e56c6.jpg)
 
 
-### Optional/Additional Temperature Data Point Request Calibration Sample
+## Optional/Additional Temperature Data Point Request Calibration Sample
 Participants are not required---but are strongly encouraged---to submit predicted temperature history  corresponding to the approximate center of the weld passes, through the sample thickness.
 These predictions should be reported at one second intervals at the locations and times given in the spreadsheet provided: [\Temperature\CalTask\Temperature_Calibration_Sample_Model_Locations.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Temperature/CalTask/Temperature_Calibration_Sample_Model_Locations.xlsx).
 The prediction point locations are visualized as the red circles in the image below.
@@ -62,9 +62,6 @@ These calibration predictions are extremely useful for cross-model behavior comp
 Temperatures tend to be considerably higher at the center of the weld pass, as opposed to the exterior thermocouple locations.
 This means that temperature changes are also wider, which is informative for comparing models with different residual stress predictions.
 Though these additional samples will not be evaluated against a ground truth, they will be used in this final cross-model comparison and evaluation.
-
-
-### Temperature Matching Example
 
 ## Deformation Data Format
 For the deformation data, we measure the deformation of the build plate measurement scheme.
