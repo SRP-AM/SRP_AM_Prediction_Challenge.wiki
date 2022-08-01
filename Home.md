@@ -29,8 +29,3 @@ Detailed material property data has been included in the challenge; including ch
 By participating in the SRP Additive Manufacturing Prediction Challenge, all participants agree that they will not perform any mechanical experiments for the purpose of calibrating or validating their models.
 IN ADDITION TO THE MATERIAL PROPERTY DATA PROVIDED, YOU ARE WELCOME TO USE ANY EXISTING PUBLISHED INFORMATION.  PLEASE KEEP TRACK OF WHICH ADDITIONAL DATA YOU DRAW FROM, IF ANY.
 
-## Funding Statements
-
- *Sandia National Laboratories is a multimission laboratory managed and operated by National Technology \& Engineering Solutions of Sandia, LLC, a wholly owned subsidiary of Honeywell International Inc., for the U.S. Department of Energy’s National Nuclear Security Administration under contract DE-NA0003525.*
-
- *Research sponsored by the U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy, Advanced Manufacturing Office, under contract DE-AC05- 00OR22725 with UT-Battelle, LLC*
