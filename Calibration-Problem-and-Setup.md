@@ -246,40 +246,22 @@ For the temperature data, power was logged indirectly (via the current and volta
 ###  Deformation
 Deformations/warping were recorded after clamp release.
 A graph of the resulting curvature is provided in the repository.
-Figure \ref{Figure:warp} provides an example of a deformed plate.
+Below is an example of a deformed plate.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=\textwidth]{Pictures/warp.jpg}
-\caption{Example of warping after clamp release}
-\label{Figure:warp}
-\end{figure}
+![warp](https://user-images.githubusercontent.com/7451908/182222199-0e1df5ed-a64a-44d2-a7ec-26043ecf3a22.jpg)
+
 
 ## Slicing/Toolpath
 For the calibration problem, the printed curl bar has four layers of even thickness.
 Each layer is approximately 2.3mm of nominal thickness (recall the approximate dimensions of the completed curl bar in figure \ref{Figure:Basic shape}).
-Each layer has 1 path of continuous deposition, called a *bead}.
-Here, the distance from bead center to bead center is 4.5mm, as in figure \ref{Fig: Bead distance}.
-Figure \ref{Fig: Bead dimensions} gives the approximate bead dimensions on a cold plate.
+Each layer has 1 path of continuous deposition, called a *bead*}.
+Here, the distance from bead center to bead center is 4.5mm, as below.
+We also give the approximate bead dimensions on a cold plate.
 
-\begin{figure}[h!]
-\centering
-\begin{minipage}[c]{.45\textwidth}
-\centering
-\includegraphics[width=\textwidth]{Pictures/bead dimensions.jpg}
-\caption{Typical single bead dimensions (cold plate)}
-\label{Fig: Bead dimensions}
-\end{minipage}
-\hfill
-\begin{minipage}[c]{.45\textwidth}
-\centering
-\includegraphics[width=\textwidth]{Pictures/center to center bead.png}
-\caption{Center to center bead distance}
-\label{Fig: Bead distance}
-\end{minipage}
-\end{figure}
+![bead dimensions](https://user-images.githubusercontent.com/7451908/182221933-a451e269-51de-4d37-bb14-aa38d4463141.jpg)
+![center to center bead](https://user-images.githubusercontent.com/7451908/182221962-b939eb53-cc25-49f0-966d-ffd7e39cc01f.png)
 
-Figure \ref{Figure: Calibration layers} outlines the planned material deposition patterns, or bead patterns, for each layer.
+The figure below outlines the planned material deposition patterns, or bead patterns, for each layer.
 The yellow bead indicates the starting bead for the layer.
 Note that the path direction changes from layer to layer.
 The bead deposition pattern is called *infill}--this term is used in the remaining discussion.
@@ -287,9 +269,4 @@ For the calibration case, each layer has 10 *long} segments (the deposition patt
 This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see section \ref{Section: Challenge Overview}).
 [The G-code](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing/STL_GCode) (XYZ coordinate description) is included in [CAD/CalTask/ModelledForSlicing](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing)
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=\textwidth]{Pictures/Calibration layers.jpg}
-\caption{Four layers of print geometry. Layer 1 is the top, layer 4 is the bottom.}
-\label{Figure: Calibration layers}
-\end{figure}
+![Calibration layers](https://user-images.githubusercontent.com/7451908/182221830-602f8e2a-db8e-4dce-a23b-2f554b9d4361.jpg)
