@@ -5,7 +5,7 @@
 2. Displacements and deformations
 3. Residual Stress
 
-This will serve as a calibration for the [challenge problem](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Challenge-Problem)
+This will serve as a calibration for the [challenge problem](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Challenge-Problem).
 
 # Geometry
 ## Calibration Geometry
