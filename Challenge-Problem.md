@@ -67,6 +67,7 @@ For this challenge task, the resolution (number of reported points through the w
 A complete data matrix may be submitted, however, only these specific lines in the $Y=0, Y=125$ planes, in three stress directions (XX, YY, ZZ) will be evaluated.
 A [template](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/Residual%20Stress%20_challenge%20sample_template.xlsx) is provided in the repository, please return your data in the requested format.
 
+## Deformation Prediction
 
 # What to turn in?
 The following files need to be turned in:
