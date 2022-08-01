@@ -174,7 +174,7 @@ This type of data is visualized in figure \ref{Figure: ContY0}
 
  
 
-\subsubsection{Format}
+### Format 
 The residual stress data for the calibration task is contained in Residual Stress $\_$calibration sample.xlsx.
 
 This dataset is split into multiple spreadsheet tabs as follows:
@@ -209,8 +209,8 @@ The final tab in the file--\path{Calibration RS Locations}--provides a template 
 
 
 
-\subsection{Simulation Support (Optional)}
-\subsubsection{File line format}
+## Simulation Support (Optional)
+### File line format
 The format of the file line is as follows: 
 \begin{enumerate}
     \item Time (sec) of the event.
