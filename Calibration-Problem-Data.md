@@ -16,7 +16,7 @@ Appendix A of the [challenge information packet](https://github.com/SRP-AM/SRP_A
 In this section, we examine the data formats provided for temperature, deformation, and residual stress.
 
 # What are we looking to match in the calibration problem?
-We first consider what we are looking to match in the calibration problem, recalling problem statement \ref{probstate: calibration}.
+We first consider what we are looking to match in the calibration problem, recalling [problem statement](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#problem-statement).
 The calibration task seeks to find the following data:
 
 1. **Temperature histories at the first 10 thermocouple locations at 1s resolution**.
@@ -38,15 +38,16 @@ Columns are then delineated as follows:
 
 - **Column 1, Timestamp:** Timestamp data formatted as <hour>:<minute>:<second>
 - **Columns 2-13, Thermocouple <number>:**. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
-    A line graph for the thermocouple readings over time is visualized in Figure \ref{Figure:Thermo Temp}
+    A line graph for the thermocouple readings over time is visualized below.
     Thermocouple numbers are visualized [here](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#temperature).
 - **Column 14, Weld Voltage:** Continuous data, measured in V
 - **Column 15, Weld Current:** Continuous data, Measured in A
 - **Column 16, Weld on:** Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled in figure \ref{Figure: Weld off}
 - **Column 17-19, <axis> Position:** Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the [curl bar coordinate system](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-coordinate-system) and [system geometry](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#system-geometry).
 
+### Thermocouple readings over time
 ![Cal_Temp_Evol](https://user-images.githubusercontent.com/7451908/182230718-6dc0b44c-cc21-4c62-bf22-8f64835ce425.jpg)
-
+### Weld on/off periods over time
 ![Cal_Temp_Weld](https://user-images.githubusercontent.com/7451908/182230737-363fbbb8-b4df-497a-a703-8bfa985e56c6.jpg)
 
 
