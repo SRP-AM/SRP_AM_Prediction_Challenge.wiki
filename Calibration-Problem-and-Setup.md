@@ -201,10 +201,9 @@ For the calibration problem, the printed curl bar has four layers of even thickn
 Each layer is approximately 2.3mm of nominal thickness (recall [the approximate dimensions of the completed curl bar](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-dimensions) above).
 Each layer has 1 path of continuous deposition, called a *bead*.
 Here, the distance from bead center to bead center is 4.5mm, as below.
+We also give the approximate bead dimensions on a cold plate.
 
 ![bead dimensions](https://user-images.githubusercontent.com/7451908/182221933-a451e269-51de-4d37-bb14-aa38d4463141.jpg)
-
-We also give the approximate bead dimensions on a cold plate.
 ![center to center bead](https://user-images.githubusercontent.com/7451908/182221962-b939eb53-cc25-49f0-966d-ffd7e39cc01f.png)
 
 The figure below outlines the planned material deposition patterns, or bead patterns, for each layer.
