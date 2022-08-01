@@ -17,15 +17,19 @@ The purpose of this shape is to magnify the distortion in one direction and allo
 The location of this printed zone is symmetric with respect to the build plate. The entire measurement data set is provided for the computational model calibration.
 
 ## Curl Bar Dimensions
-![curl bar dimensions](https://user-images.githubusercontent.com/7451908/182220210-859b88ff-9372-4f32-9913-5cff81bfbe89.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182220210-859b88ff-9372-4f32-9913-5cff81bfbe89.jpg width="800">
 
 Approximate dimensions are shown in the figure above. The printed zone (red) size is approximately $10\times 48\times 503$ mm. The base plate is approximately $12.70 \times 101.60 \times 600.00$ mm.
 
 ## Curl Bar Coordinate System
+### Origin
 The origin for the system geometry is located on the top center of the base plate.
-This coordinate system is visualized below:
 
 <img src=https://user-images.githubusercontent.com/7451908/182220299-552a2e0b-c802-41c9-bacd-81d938423179.jpg width=500>
+
+### Coordinate System
+This coordinate system is visualized below:
+
 <img src=https://user-images.githubusercontent.com/7451908/182220317-a4993895-832e-40ff-b649-50ca9cc4599e.jpg width=500>
 
 ## System Geometry.
@@ -110,7 +114,7 @@ Since the deposition conditions (specifically the scan path) were different for 
 ### Strain-Stress Curves
 Corresponding strain-stress curves are visualized below. The original data is included in [WAAM Results revBLB.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/ResidualStress/CalTask/WAAM%20Results%20revBLB.xlsx).
 
-![tensile_data](https://user-images.githubusercontent.com/7451908/182223331-0481b244-5184-48db-b634-2bac83fa7bee.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182223331-0481b244-5184-48db-b634-2bac83fa7bee.jpg width=600>
 
 The team thanks Dr. Jay Caroll and Todd Huber for providing this experimental data.
 
@@ -143,13 +147,14 @@ During this project the *open loop* mode was used.
 - **Robot:** ABB 2600
 - **DAQ system:** NI CRIO 9035
 
-![vertical torch](https://user-images.githubusercontent.com/7451908/182223925-952f0e06-1f14-4b4b-aa53-fe20b3c75cb9.jpg)
+
+<img src=https://user-images.githubusercontent.com/7451908/182223925-952f0e06-1f14-4b4b-aa53-fe20b3c75cb9.jpg width="600">
 
 # Clamping and base plate
 A visual of the clamping and base plate set up is included here.
 Note that this figure is not exact, and precise clamping geometry is provided in the CAD repository.
 
-![Uploading clamping base plate.png…]()
+<img src=https://user-images.githubusercontent.com/7451908/182253918-3ddf008d-07b4-4ecb-917c-d492f21916e0.png width=600>
 
 The base plate dimensions are: 0.5” thick, 24” long, 4” wide.
 Recall our [previous visualization](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-dimensions) of the dimensions of the base plate and curl bar (in mm).
@@ -162,20 +167,19 @@ The repository includes the following relevant files: [the models for the clamps
 ##  Temperature
 For temperature data, the setup had 10 thermocouples: 4 thermocouples on each long side and 1 on each short side as pictured below.
 
-![thermocouple locations](https://user-images.githubusercontent.com/7451908/182222817-4f3d5125-0389-4bd8-b2ae-1483627fd309.png)
+<img src=https://user-images.githubusercontent.com/7451908/182222817-4f3d5125-0389-4bd8-b2ae-1483627fd309.png width=600>
 
 Two additional thermocouples were included: one for the table and one for the ambient air.
 This results in a total of 12 thermocouples, numbered as in the figure below.
 These thermocouples were firmly mounted with a screw. 
 A [CAD file](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/CAD/CalTask/ModelledAfterPrinting/Accessories/Thermocouple.SLDPRT) with the exact thermocouple locations is included in the repository.
 
-![thermocouple numbering](https://user-images.githubusercontent.com/7451908/182222942-db5e4284-e918-4703-a115-d0c62823e811.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182222942-db5e4284-e918-4703-a115-d0c62823e811.jpg width=600>
 
 The temperatures, deposition starts, and stops were recorded at 1s resolution.
 Thermal blankets cover the wires and the support plates and extend to the edge of the build plate as visualized below.
 
-![BeforeDepositionJul 31, 10 49 29 AM](https://user-images.githubusercontent.com/7451908/182223028-c4bbe1b4-2bb7-454e-bf4f-a90ce4e7ec25.jpg)
-
+<img src=https://user-images.githubusercontent.com/7451908/182223028-c4bbe1b4-2bb7-454e-bf4f-a90ce4e7ec25.jpg width=600>
 
 ##  Power
 For this setup, one can assume constant power as it does not fluctuate significantly.
@@ -187,8 +191,7 @@ Deformations/warping were recorded after clamp release.
 A graph of the resulting curvature is provided in the repository.
 Below is an example of a deformed plate.
 
-![warp](https://user-images.githubusercontent.com/7451908/182222199-0e1df5ed-a64a-44d2-a7ec-26043ecf3a22.jpg)
-
+<img src=https://user-images.githubusercontent.com/7451908/182222199-0e1df5ed-a64a-44d2-a7ec-26043ecf3a22.jpg width="600">
 
 # Slicing/Toolpath
 For the calibration problem, the printed curl bar has four layers of even thickness.
@@ -197,8 +200,9 @@ Each layer has 1 path of continuous deposition, called a *bead*.
 Here, the distance from bead center to bead center is 4.5mm, as below.
 We also give the approximate bead dimensions on a cold plate.
 
-![bead dimensions](https://user-images.githubusercontent.com/7451908/182221933-a451e269-51de-4d37-bb14-aa38d4463141.jpg)
-![center to center bead](https://user-images.githubusercontent.com/7451908/182221962-b939eb53-cc25-49f0-966d-ffd7e39cc01f.png)
+<img src=https://user-images.githubusercontent.com/7451908/182221933-a451e269-51de-4d37-bb14-aa38d4463141.jpg width="300">
+<img src=https://user-images.githubusercontent.com/7451908/182221962-b939eb53-cc25-49f0-966d-ffd7e39cc01f.png width="300">
+
 
 The figure below outlines the planned material deposition patterns, or bead patterns, for each layer.
 The yellow bead indicates the starting bead for the layer.
@@ -208,7 +212,7 @@ For the calibration case, each layer has 10 *long* segments (the deposition patt
 This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see section \ref{Section: Challenge Overview}).
 [The G-code](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing/STL_GCode) (XYZ coordinate description) is included in [CAD/CalTask/ModelledForSlicing](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing)
 
-![Calibration layers](https://user-images.githubusercontent.com/7451908/182221830-602f8e2a-db8e-4dce-a23b-2f554b9d4361.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182221830-602f8e2a-db8e-4dce-a23b-2f554b9d4361.jpg width="800">
 
 # References
 
