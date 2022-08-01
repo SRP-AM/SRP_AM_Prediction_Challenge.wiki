@@ -82,9 +82,8 @@ Predictions should be returned as the third column of [DeformationMapsCal.xlsx](
 
 ## Residual Stress Data
 
-Residual stress data were obtained using two key methods: [Neutron diffraction](https://neutrons.ornl.gov/sns) (SNS, Vulcan beam) \cite{NDornl} and the [Contour method](https://www.lanl.gov/contour/)
-\cite{Contref}.
-The residual stress data for the calibration task is contained in Residual Stress _calibration sample.xlsx.
+Residual stress data were obtained using two key methods: [Neutron diffraction](https://neutrons.ornl.gov/sns) (SNS, Vulcan beam) [1] and the [Contour method](https://www.lanl.gov/contour/) [2].
+The residual stress data for the calibration task is contained in [Residual Stress _calibration sample.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/ResidualStress/CalTask/Residual%20Stress%20_calibration%20sample.xlsx).
 
 This dataset is split into multiple spreadsheet tabs as follows:
 - Calibration Central (Y=0)_ND
@@ -168,3 +167,8 @@ The repository also includes visualizations of the above files in PNG format.
 - Curlbar500Final_speed_nowipe_withpause_AB.000.png
 - Curlbar500Final_speed_nowipe_withpause_AB.001.png
 - Curlbar500Final_speed_nowipe_withpause_AB.002.png
+
+# References
+
+[1] Spallation Neutron Source. Neutron Sciences Directorate, Oak Ridge National Laboratory, https://neutrons.ornl.gov/sns. 
+[2] Prime, Michael B., and Adrian T. DeWald. The contour method. *Practical residual stress measurement methods* 109-138, 2013.
