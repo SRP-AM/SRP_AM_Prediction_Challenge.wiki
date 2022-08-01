@@ -84,6 +84,18 @@ Predictions should be returned as the third column of [DeformationMapsCal.xlsx](
 
 Residual stress data were obtained using two key methods: [Neutron diffraction](https://neutrons.ornl.gov/sns) (SNS, Vulcan beam) \cite{NDornl} and the [Contour method](https://www.lanl.gov/contour/)
 \cite{Contref}.
+The residual stress data for the calibration task is contained in Residual Stress _calibration sample.xlsx.
+
+This dataset is split into multiple spreadsheet tabs as follows:
+- Calibration Central (Y=0)_ND
+- Calibration Central (Y=0)_Cont
+- Calibration left (Y=-125)_ND
+- Calibration left(Y=-125)_Cont
+- Calibration right(Y=125)_ND
+- Calibration RS Locations
+
+Here ND indicates data extracted via neutron diffraction and Cont indicates data extracted via the contour method.
+The final tab in the file--Calibration RS Locations--provides a template for reporting the calculated residual stress problem for the calibration problem.
 
 ### Neutron Diffraction
 For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm as shown below.
@@ -102,32 +114,6 @@ The stresses are volume averaged over this volume.
 The figures about visualize the Neutron Diffraction derived residual stresses in the $Y=0$ plane.
 This highlights the grid measurements and rigid structure of the neutron diffraction derived data, and gives a clear comparison between the stresses in each direction.
 
-### Contour Method
-The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below.
-
-![contour method](https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg)
-
-Below is an example of visualizing residual stress measurements taken via the contour method.
-
-![Cal_ContY0YY](https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg)
-
-
-
-
-
-
-### Format
-The residual stress data for the calibration task is contained in Residual Stress _calibration sample.xlsx.
-
-This dataset is split into multiple spreadsheet tabs as follows:
-- Calibration Central (Y=0)_ND
-- Calibration Central (Y=0)_Cont
-- Calibration left (Y=-125)_ND
-- Calibration left(Y=-125)_Cont
-- Calibration right(Y=125)_ND
-- Calibration RS Locations
-
-Here ND indicates data extracted via neutron diffraction and Cont indicates data extracted via the contour method.
 For the neutron diffraction data, we have the following column structure:
 
 - **Column 1, X(mm)**: Integer data, the X position in mm. Measurements were taken in intervals of 5 mm between -20 and 20mm.
@@ -137,16 +123,21 @@ For the neutron diffraction data, we have the following column structure:
 - **Column 5, Sigma YY (MPA)**: Continuous data, the measured residual stress in the Y direction, taken in megapascals.
 - **Column 6, Sigma ZZ (MPA)**: Continuous data, the measured residual stress in the Z direction, taken in megapascals.
 
+### Contour Method
+The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below.
+
+![contour method](https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg)
+
+Below is an example of visualizing residual stress measurements taken via the contour method.
+
+![Cal_ContY0YY](https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg)
+
 For the contour method data, we have the following column structure:
 
 - **Column 1, X(mm)**: Continuous data, the X position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate.
 - **Column 2, Y(mm)**: Continuous data, the Y position in mm. This value is constant, as in the neutron diffraction data.
 - **Column 3, Z(mm)**: Continuous data, the Z position in mm. Not limited to a few integer measurements, taken through the entire thickness of the plate.
 - **Column 4, Sigma YY (MPA)**: Continuous data, the measured residual stress in the Y direction, taken in megapascals.
-
-
-The final tab in the file--Calibration RS Locations--provides a template for reporting the calculated residual stress problem for the calibration problem.
-
 
 
 ## Simulation Support (Optional)
