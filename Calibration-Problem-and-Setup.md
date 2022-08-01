@@ -9,22 +9,17 @@ This will serve as a calibration for the [challenge problem](https://github.com/
 
 # Geometry
 ## Calibration Geometry
-The calibration problem geometry is known as a *curl bar*.  
-It consists of a long sheet of material with one axis significantly longer than the others.
-The purpose of this shape is to magnify the distortion in one direction and allow for direct measurements with classic shop tools.
-The shape printed on a base plate is shown in the figure below:
+The calibration problem geometry is known as a *curl bar*. It consists of a long sheet of material with one axis significantly longer than the others.
+The purpose of this shape is to magnify the distortion in one direction and allow for direct measurements with classic shop tools. The shape printed on a base plate is shown in the figure below:
 
 ![Basic Curl Bar](https://user-images.githubusercontent.com/7451908/182220100-e88222d4-b667-4eb1-9f06-6c7521eaa78e.png)
 
-The location of this printed zone is symmetric with respect to the build plate.
-The entire measurement data set is provided for the computational model calibration.
+The location of this printed zone is symmetric with respect to the build plate. The entire measurement data set is provided for the computational model calibration.
 
 ## Curl Bar Dimensions
 ![curl bar dimensions](https://user-images.githubusercontent.com/7451908/182220210-859b88ff-9372-4f32-9913-5cff81bfbe89.jpg)
 
-Approximate dimensions are shown in the figure above. 
-The printed zone (red) size is approximately $10\times 48\times 503$ mm.
-The base plate is approximately $12.70 \times 101.60 \times 600.00$ mm.
+Approximate dimensions are shown in the figure above. The printed zone (red) size is approximately $10\times 48\times 503$ mm. The base plate is approximately $12.70 \times 101.60 \times 600.00$ mm.
 
 ## Curl Bar Coordinate System
 The origin for the system geometry is located on the top center of the base plate.
