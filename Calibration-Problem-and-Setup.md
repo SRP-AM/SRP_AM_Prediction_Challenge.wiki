@@ -74,9 +74,9 @@ The first and second resources provide data for the machine used for challenge b
 
 ##  Wire and as deposited properties essentials
 The following table gives an overview of the wire and as-deposited properties.
-Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS A5.18/A5.18M.
+Here we consider the following specific setting: SUPERARC&reg; L-59&reg; and AWS A5.18/A5.18M.
 
-
+### Wire Properties
 |**Property** | **Values** | **Notes**|
 |------------|------------|------------|
 | Yield Strength MPa (ksi) | 460(67) | 90\% Ar/10\% C02|
@@ -84,11 +84,13 @@ Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS
 | Elongation \% |	25 | |
 | Composition |	0.06-0.15\% C, 1.40-1.85\% Mn, 0.80-1.15\% Si, 0.035\% S max, 0.025\% P max, 0.50\% Cu max, 0.15\% Mo max, 0.03\% V max | |
 | Density lb/in3 | 0.283 | |
-|<td colspan=1> **As printed properties** |
+### As-deposited properties
+|**Property** | **Values** | **Notes**|
+|------------|------------|------------|
 | Yield Strength MPa | 360 ± 7 MPa	| Steady state, isotropic|
 | Tensile Strength |	475 ± 4 MPa	| Steady state, isotropic|
 
-Note that more details on "as printed" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
+Note that more details on "as-deposited" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
 
 ##  Temperature-dependent mechanical properties
 Temperature dependent true-stress/true-strain constitutive data was reported in a previously published simulation study on the same ORNL Big Area Additive Manufacturing process using the same L59 Lincoln Feed wire (ER70S7 by AWS) \cite{Nycz2021}.
