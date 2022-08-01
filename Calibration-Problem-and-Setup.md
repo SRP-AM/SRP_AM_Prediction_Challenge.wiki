@@ -12,7 +12,6 @@ This will serve as a calibration for the [challenge problem](https://github.com/
 The calibration problem geometry is known as a *curl bar*.  
 It consists of a long sheet of material with one axis significantly longer than the others.
 The purpose of this shape is to magnify the distortion in one direction and allow for direct measurements with classic shop tools.
-
 The shape printed on a base plate is shown in the figure below:
 
 ![Basic Curl Bar](https://user-images.githubusercontent.com/7451908/182220100-e88222d4-b667-4eb1-9f06-6c7521eaa78e.png)
