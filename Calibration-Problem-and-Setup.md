@@ -88,10 +88,10 @@ Here we consider the following specific setting: SUPERARC&reg; L-59&reg; and AWS
 | Yield Strength MPa | 360 ± 7 MPa	| Steady state, isotropic|
 | Tensile Strength |	475 ± 4 MPa	| Steady state, isotropic|
 
-Note that more details on "as-deposited" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
+Note that more details on "as-deposited" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" [8].
 
 ##  Temperature-dependent mechanical properties
-Temperature dependent true-stress/true-strain constitutive data was reported in a previously published simulation study on the same ORNL Big Area Additive Manufacturing process using the same L59 Lincoln Feed wire (ER70S7 by AWS) \cite{Nycz2021}.
+Temperature dependent true-stress/true-strain constitutive data was reported in a previously published simulation study on the same ORNL Big Area Additive Manufacturing process using the same L59 Lincoln Feed wire (ER70S7 by AWS) [7].
 However, in that sudy, the same temperature-dependent properties appear to have been used for the printed wall, the base plate, and the table.
 
 For the current challenge, a limited number of tensile tests were performed at three temperatures on tensile bars extracted from the as-printed material.
@@ -209,7 +209,7 @@ The yellow bead indicates the starting bead for the layer.
 Note that the path direction changes from layer to layer.
 The bead deposition pattern is called *infill*--this term is used in the remaining discussion.
 For the calibration case, each layer has 10 *long* segments (the deposition pattern fills the length of the curl bar).
-This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see section \ref{Section: Challenge Overview}).
+This is an important distinction between the calibration problem and the challenge problem, since the challenge problem deposition pattern fills the width of the curl bar in short segments (see the [Challenge Problem Overview](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Challenge-Problem#overview) for details).
 [The G-code](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing/STL_GCode) (XYZ coordinate description) is included in [CAD/CalTask/ModelledForSlicing](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledForSlicing)
 
 <img src=https://user-images.githubusercontent.com/7451908/182221830-602f8e2a-db8e-4dce-a23b-2f554b9d4361.jpg width="800">
