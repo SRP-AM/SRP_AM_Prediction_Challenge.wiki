@@ -1,5 +1,3 @@
-
-
 **Problem Statement:** *Given all the input and output data, create a model/simulation that would match the provided results. Data to be matched are:*
 
 1. Temperature histories
@@ -7,7 +5,6 @@
 3. Residual Stress
 
 This will serve as a calibration for the challenge problem (see Chapter \ref{Chapter:Challenge}).
-
 
 # Geometry
 ## Calibration Geometry
@@ -58,8 +55,7 @@ Note that more detailed geometry information is provided in the [CAD models repo
 - **Toe Clamping Material:** Steel
 - **Welding Blanket Material:** Carbon fiber. Specific material files [in the repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Other/WeldBlanket.pdf).
 
-##  Literature}
-\label{Section:Literature}
+##  Literature
 Participants are encouraged to select the material properties best suited to their analysis method.
 Here we include a non-exhaustive list of potential resources.
 The first and second resources provide data for the machine used for challenge builds.
@@ -106,9 +102,7 @@ The tensile axis of the specimens was aligned along the long-axis of the printed
 Here we provide limited data for tensile bars extracted from both the Calibration weldment and from the Challenge weldment.
 Since the deposition conditions (specifically the scan path) were different for the two geometries, we note in table \ref{Table:Tensile Bar Data} the differences in tensile behavior.
 
-Corresponding strain-stress curves are visualized in figure \ref{fig: stress_strain}, and the original data is included in [WAAM Results revBLB.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/ResidualStress/CalTask/WAAM%20Results%20revBLB.xlsx).
-
-Limited Tensile Bar Data
+### Limited Tensile Bar Data
 
 |**Sample name** | **Area (mm^2)**| **Temp (C)** |	**UTS (MPa)** | **Gauge Width (mm)**	| **Gauge Thickness (mm)** | **Extensometer Length (mm)**|
 |--|--|--|--|--|--|--|
@@ -120,14 +114,10 @@ Limited Tensile Bar Data
  |Challenge 400C | 11.63 | 400 | 463.68 | 5.97 | 1.95 | 32.30|
  |Challenge 550C | 11.77 | 550 | 257.26 | 5.99 | 1.96 | 32.02|
 
+### Strain-Stress Curves
+Corresponding strain-stress curves are visualized below. The original data is included in [WAAM Results revBLB.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/ResidualStress/CalTask/WAAM%20Results%20revBLB.xlsx).
 
-
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/tensile_data.jpg}
-\caption{Visualization of the stress/strain curves for the extracted tensile bars.}
-\label{fig: stress_strain}
-\end{figure}
+![tensile_data](https://user-images.githubusercontent.com/7451908/182223331-0481b244-5184-48db-b634-2bac83fa7bee.jpg)
 
 The team thanks Dr. Jay Caroll and Todd Huber for providing this experimental data.
 
@@ -151,31 +141,20 @@ The system can operate in **constant deposition rate** (open loop) or **compensa
 For the latter, it adjusts its deposition rate in real time to compensate for material flow, slicing inaccuracies, temperature expansion or deformations to deliver the required geometry.
 During this project the *open loop* mode was used.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/vertical torch.jpg}
-\caption{Visualization of the torch orientation}
-\label{Figure:vertical torch}
-\end{figure}
 
 ##  Hardware:
 - **Power Source:** Lincoln Electric Power Wave R450
 - **Torch:** Swanneck WH652T STD 22D S22645 523
-- **Torch orientation:** Vertical (see figure \ref{Figure:vertical torch}).
+- **Torch orientation:** Vertical (see image below).
 - **Wire stickout:** 12mm (distance from the torch tip to the end  of the wire). This value is maintained constant throughout the process.
 - **Robot:** ABB 2600
 - **DAQ system:** NI CRIO 9035
 
+![vertical torch](https://user-images.githubusercontent.com/7451908/182223925-952f0e06-1f14-4b4b-aa53-fe20b3c75cb9.jpg)
 
 # Clamping and base plate
-A visual of the clamping and base plate set up is included in Figure \ref{Figure:clamp base}.
+A visual of the clamping and base plate set up is included here.
 Note that this figure is not exact, and precise clamping geometry is provided in the CAD repository.
-
-Here, the base plate dimensions are: 0.5” thick, 24” long, 4” wide.
-Recall figure \ref{Figure:Basic dimensions} visualizes the dimensions of the base plate and curl bar (in mm).
-A blanket was used to insulate the plate from the table, with specifications  provided.
-The clamping was done all around the base plate, with the bolts tightened to 30ft*lb of torque.
-The repository includes the following relevant files: the models for the clamps ("CLAMP.SLDPRT"), a model of the underlying table, and camera pictures of the actual setup.
 
 \begin{figure}[h!]
 \centering
@@ -184,38 +163,31 @@ The repository includes the following relevant files: the models for the clamps 
 \label{Figure:clamp base}
 \end{figure}
 
+Note that the base plate dimensions are: 0.5” thick, 24” long, 4” wide.
+Recall figure \ref{Figure:Basic dimensions} visualizes the dimensions of the base plate and curl bar (in mm).
+A blanket was used to insulate the plate from the table, with specifications  provided.
+The clamping was done all around the base plate, with the bolts tightened to 30ft*lb of torque.
+The repository includes the following relevant files: [the models for the clamps ("CLAMP.SLDPRT")](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/CAD/CalTask/ModelledAfterPrinting/Accessories/CLAMP.SLDPRT), a [model of the underlying table](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask/ModelledAfterPrinting/Table%20Assembly), and [camera pictures of the actual setup](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/Pictures).
+
+
 # Instrumentation
 ##  Temperature
-For temperature data, the setup had 10 thermocouples: 4 thermocouples on each long side and 1 on each short side as pictured in figure \ref{Figure:Thermo loc}.
+For temperature data, the setup had 10 thermocouples: 4 thermocouples on each long side and 1 on each short side as pictured below.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/thermocouple locations.png}
-\caption{Thermocouple locations}
-\label{Figure:Thermo loc}
-\end{figure}
+![thermocouple locations](https://user-images.githubusercontent.com/7451908/182222817-4f3d5125-0389-4bd8-b2ae-1483627fd309.png)
 
 Two additional thermocouples were included: one for the table and one for the ambient air.
-This results in a total of 12 thermocouples, numbered as in figure \ref{Figure:Thermo Num}.
-These thermocouples were firmly mounted with a screw, again as depicted in \ref{Figure:Thermo Num}.
+This results in a total of 12 thermocouples, numbered as in the figure below.
+These thermocouples were firmly mounted with a screw. 
 A [CAD file](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/CAD/CalTask/ModelledAfterPrinting/Accessories/Thermocouple.SLDPRT) with the exact thermocouple locations is included in the repository.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/thermocouple numbering.jpg}
-\caption{Thermocouple Numbering}
-\label{Figure:Thermo Num}
-\end{figure}
+![thermocouple numbering](https://user-images.githubusercontent.com/7451908/182222942-db5e4284-e918-4703-a115-d0c62823e811.jpg)
 
 The temperatures, deposition starts, and stops were recorded at 1s resolution.
-Thermal blankets cover the wires and the support plates and extend to the edge of the build plate; see figure \ref{fig:thermal blanket} for reference.
+Thermal blankets cover the wires and the support plates and extend to the edge of the build plate as visualized below.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.7\textwidth, angle=180]{Pictures/BeforeDepositionJul 31, 10 49 29 AM.jpg}
-\caption{Print Bed Coverage with Welding Blankets}
-\label{fig:thermal blanket}
-\end{figure}
+![BeforeDepositionJul 31, 10 49 29 AM](https://user-images.githubusercontent.com/7451908/182223028-c4bbe1b4-2bb7-454e-bf4f-a90ce4e7ec25.jpg)
+
 
 ##  Power
 For this setup, one can assume constant power as it does not fluctuate significantly.
