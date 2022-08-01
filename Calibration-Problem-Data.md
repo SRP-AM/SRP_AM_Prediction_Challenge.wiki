@@ -46,17 +46,17 @@ Columns are then delineated as follows:
 - **Column 17-19, <axis> Position:** Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the [curl bar coordinate system](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-coordinate-system) and [system geometry](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#system-geometry).
 
 ### Thermocouple readings over time
-![Cal_Temp_Evol](https://user-images.githubusercontent.com/7451908/182230718-6dc0b44c-cc21-4c62-bf22-8f64835ce425.jpg)
-### Weld on/off periods over time
-![Cal_Temp_Weld](https://user-images.githubusercontent.com/7451908/182230737-363fbbb8-b4df-497a-a703-8bfa985e56c6.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182230718-6dc0b44c-cc21-4c62-bf22-8f64835ce425.jpg width="600">
 
+### Weld on/off periods over time
+<img src=https://user-images.githubusercontent.com/7451908/182230737-363fbbb8-b4df-497a-a703-8bfa985e56c6.jpg width="650">
 
 ## Optional/Additional Temperature Data Point Request Calibration Sample
 Participants are not required---but are strongly encouraged---to submit predicted temperature history  corresponding to the approximate center of the weld passes, through the sample thickness.
 These predictions should be reported at one second intervals at the locations and times given in the spreadsheet provided: [\Temperature\CalTask\Temperature_Calibration_Sample_Model_Locations.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Temperature/CalTask/Temperature_Calibration_Sample_Model_Locations.xlsx).
 The prediction point locations are visualized as the red circles in the image below.
 
-![contour method](https://user-images.githubusercontent.com/7451908/182230834-c4c667de-a3e8-49ed-a69b-883dfd176949.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182230834-c4c667de-a3e8-49ed-a69b-883dfd176949.jpg width="1000">
 
 These calibration predictions are extremely useful for cross-model behavior comparison.
 Temperatures tend to be considerably higher at the center of the weld pass, as opposed to the exterior thermocouple locations.
@@ -67,13 +67,13 @@ Though these additional samples will not be evaluated against a ground truth, th
 For the deformation data, we measure the deformation of the build plate measurement scheme.
 Measurements were taken from the flat surface to the bottom of the (deformed) build plat, as below:
 
-![deformation measurement](https://user-images.githubusercontent.com/7451908/182230977-63f29f8e-3145-4df8-a960-19b156939921.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182230977-63f29f8e-3145-4df8-a960-19b156939921.jpg width="600">
 
 The calibration deformation data is included in [DeformationMapsCal.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Deformation/CalTask/DeformationMapsCal.xlsx).
 Column 1 gives the X value, and Column 2 gives the deformation value.
 An example of the line tracing used to calculate these deformations is included below.
 
-![printed part outline](https://user-images.githubusercontent.com/7451908/182231051-9872be65-3565-468d-8d6d-27b1fcafa561.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182231051-9872be65-3565-468d-8d6d-27b1fcafa561.jpg width="600">
 
 When reporting your deformation calibration results, please use the copy of the original file found in the [File Return Folder/Optional Calibration Return Files](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/File%20Return%20Folder/Optional%20Calibration%20Return%20Files).
 Predictions should be returned as the third column of [DeformationMapsCal.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/Optional%20Calibration%20Return%20Files/DeformationMapsCal.xlsx).  
@@ -100,15 +100,15 @@ The final tab in the file--Calibration RS Locations--provides a template for rep
 ### Neutron Diffraction
 For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm as shown below.
 
-![Neutron diffraction data location](https://user-images.githubusercontent.com/7451908/182231168-969ee513-874c-4c7c-abdd-fbea2bba40a8.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182231168-969ee513-874c-4c7c-abdd-fbea2bba40a8.jpg width="800">
 
 The neutron diffraction method covers data in all three directions, but the measurements were taken through the build *and* 2mm below (Z=-2).
 SNS data was obtained using 2mm collimator with Sigma XX and ZZ measurement cube of $2 \times 5 \times 2$ mm and Sigma YY $2 \times 3 \times 2$ mm.
 The stresses are volume averaged over this volume.
 
-![Cal_NDY0XX](https://user-images.githubusercontent.com/7451908/182231213-bdc9e352-951e-4a85-84a6-de21df526826.jpg)
-![Cal_NDY0YY](https://user-images.githubusercontent.com/7451908/182231219-1a571ca9-274b-4844-86aa-2aad7f0fecab.jpg)
-![Cal_NDY0ZZ](https://user-images.githubusercontent.com/7451908/182231225-42c9c64f-9f62-473f-a554-6172fcff12d2.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182231213-bdc9e352-951e-4a85-84a6-de21df526826.jpg width="400">
+<img src=https://user-images.githubusercontent.com/7451908/182231219-1a571ca9-274b-4844-86aa-2aad7f0fecab.jpg width="400">
+<img src=https://user-images.githubusercontent.com/7451908/182231225-42c9c64f-9f62-473f-a554-6172fcff12d2.jpg width="400">
 
 
 The figures about visualize the Neutron Diffraction derived residual stresses in the $Y=0$ plane.
@@ -126,11 +126,11 @@ For the neutron diffraction data, we have the following column structure:
 ### Contour Method
 The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below.
 
-![contour method](https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg width="1000">
 
 Below is an example of visualizing residual stress measurements taken via the contour method.
 
-![Cal_ContY0YY](https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg width="500">
 
 For the contour method data, we have the following column structure:
 
