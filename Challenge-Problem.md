@@ -86,13 +86,13 @@ This should be emailed to nycza@ornl.gov with the subject line "SRP AM Challenge
 
 ## Frequently asked questions
 -  Are there tolerances on the dimensions?
-  -  No.
+    -  *No.*
 
 -  Where is the origin located?
-  -  In the middle of the base plate.
+    -  *In the middle of the base plate.*
 
 -  Does the printing process modify the settings dynamically?
-  -  Not during this exercise.
+    -  *Not during this exercise.*
 
 -  Do modelers need more information, such as flow curves, hardening rule, thermophysical data all vs temperature and over a useful range of temperature?
-  -  Participants need to model this themselves. The way such factors are incorporated should be reported in the [participant questionaire](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/Participant_Questionaire.docx).
+    -  *Participants need to model this themselves. The way such factors are incorporated should be reported in the [participant questionaire](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/Participant_Questionaire.docx).*
