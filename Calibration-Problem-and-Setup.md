@@ -1,4 +1,5 @@
-**Problem Statement:** *Given all the input and output data, create a model/simulation that would match the provided results. Data to be matched are:*
+# Problem Statement
+*Given all the input and output data, create a model/simulation that would match the provided results. Data to be matched are:*
 
 1. Temperature histories
 2. Displacements and deformations
