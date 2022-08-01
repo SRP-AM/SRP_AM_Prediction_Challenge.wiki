@@ -1,6 +1,6 @@
 # What calibration data are provided?
 The following types of calibration data are provided.
-Appendix \ref{App:File Tables} gives a complete index of files in the repository.
+Appendix A of the [challenge information packet](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/challenge_info_packet.pdf) gives a complete index of files in the repository.
 1. Geometry
     - CAD files for: print object, base plate, mounting, build table, and locations of the thermocouples.
     - Common origin location for the parts (center of the build plate)
