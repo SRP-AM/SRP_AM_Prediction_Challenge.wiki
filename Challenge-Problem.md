@@ -16,7 +16,7 @@ Note also that the deposition pattern fills along the width rather than the leng
 
 Above, see the four layers of the print geometry for the challenge problem, with the toolpath for each layer. Layer 1 is the top, layer 4 is the bottom.  Yellow indicates the starting point of the toolpath for each layer.
 
-The external dimensions, origin, welding parameters are all exactly the same as in the calibration setting.
+The external dimensions, origin, welding parameters are all exactly the same as in the [calibration setting](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup).
 The exact details for the challenge problem setup are provided in the [CAD files in the repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/ChallTask).
 
 
@@ -64,14 +64,9 @@ For the residual stress task, the goal is to compare measurements along seven se
 The vertical lines in the Y-plane are given at $X=0, X=10, X=20$ and the horizontal lines in the Y-plane are given at $Z=7, Z=1, Z=-2, Z=-12$.
 These lines go through the entire width and thickness, as in the visualizations below.
 In these figures the seven section lines are numbered as follows: Line 1: X=0, Line 2: X=10, Line 3: X=20, Line 4: Z=7, Line 5: Z=1, Line 6: Z=-2, Line 7: Z=-12.
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/Y0 Stress Lines}
-\includegraphics[width=.8\textwidth]{Pictures/Y125 Stress Lines}
-\caption{Locations of the seven section lines for evaluating residual stress. Line 1: X=0, Line 2: X=10, Line 3: X=20, Line 4: Z=7, Line 5: Z=1, Line 6: Z=-2, Line 7: Z=-12.}
-\label{Fig: Section lines}
-\end{figure}
 
+![Y0 Stress Lines](https://user-images.githubusercontent.com/7451908/182244798-afddecda-946d-4354-9f84-4049aa2e25a7.jpg)
+![Y125 Stress Lines](https://user-images.githubusercontent.com/7451908/182244810-ff8cf518-ae50-4886-ae87-f573f6f37119.jpg)
 
 For this challenge task, the resolution (number of reported points through the width or thickness) is up to the participant.
 A complete data matrix may be submitted, however, only these specific lines in the $Y=0, Y=125$ planes, in three stress directions (XX, YY, ZZ) will be evaluated.
