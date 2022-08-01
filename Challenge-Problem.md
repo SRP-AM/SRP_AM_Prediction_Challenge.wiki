@@ -1,5 +1,3 @@
-\chapter{Challenge Problem}
-
 # Overview
 
 ## Geometry and Setup
