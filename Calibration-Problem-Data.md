@@ -2,7 +2,7 @@
 The following types of calibration data are provided.
 Appendix \ref{App:File Tables} gives a complete index of files in the repository.
 1. Geometry
-    - CAD files for: print object, base palte, mounting, build table, and locations of the thermocouples.
+    - CAD files for: print object, base plate, mounting, build table, and locations of the thermocouples.
     - Common origin location for the parts (center of the build plate)
 2. Printing log file
     - Temperature from the thermocouples
@@ -18,12 +18,12 @@ In this section, we examine the data formats provided for temperature, deformati
 # What are we looking to match in the calibration problem?
 We first consider what we are looking to match in the calibration problem, recalling problem statement \ref{probstate: calibration}.
 The calibration task seeks to find the following data:
-\begin{enumerate}
+
 1. **Temperature histories at the first 10 thermocouple locations at 1s resolution**.
-    - In addition to the thermocouple temperature history, participants may also simulate specific additional locations in the build that are typically reported in literature (recall section \ref{Section:Literature}). This is recommended, but optional.
+    - In addition to the thermocouple temperature history, participants may also simulate specific additional locations in the build that are typically reported in [literature](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#literature). This is recommended, but optional.
 2. **Overall edge displacements and curvature of the curl bar after clamp release**
 3. **Residual Stress**
-\end{enumerate}
+
 
 Use the provided spreadsheets to report the results for the specific times and locations.
 Returning the matched calibration data package is recommended but not required; we plan to use this matched data in the final publication of the results.
@@ -36,14 +36,14 @@ Temperature data is provided as a .xlsx file.
 The first 5 rows provide background statistics for the experiment data (operator, wire, gas, etc.)
 Columns are then delineated as follows:
 
-- **Column 1, Timestamp:** Timestamp data formatted as \texttt{<hour>:<minute>:<second>}
-- **Columns 2-13, Thermocouple \texttt{<number>}:**. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
+- **Column 1, Timestamp:** Timestamp data formatted as <hour>:<minute>:<second>
+- **Columns 2-13, Thermocouple <number>:**. Continuous data, temperature measurements in celsius for each thermocouple (total of 12).
     A line graph for the thermocouple readings over time is visualized in Figure \ref{Figure:Thermo Temp}
-    Recall the thermocouple numbers are visualized in figure \ref{Figure:Thermo Num}.
+    Thermocouple numbers are visualized [here](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#temperature).
 - **Column 14, Weld Voltage:** Continuous data, measured in V
 - **Column 15, Weld Current:** Continuous data, Measured in A
 - **Column 16, Weld on:** Binary data, indicates whether the power is on or off, 1 for on and 0 for off. The off periods are modelled in figure \ref{Figure: Weld off}
-- **Column 17-19, \texttt{<axis>} Position:** Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the visualization in figure \ref{Figure:System geometry}.
+- **Column 17-19, <axis> Position:** Continuous data, print head locations (X, Y, Z) in mm. Origin located in the center of the part, recall the [curl bar coordinate system](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#curl-bar-coordinate-system) and [system geometry](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/wiki/Calibration-Problem-and-Setup#system-geometry).
 
 ![Cal_Temp_Evol](https://user-images.githubusercontent.com/7451908/182230718-6dc0b44c-cc21-4c62-bf22-8f64835ce425.jpg)
 
@@ -52,8 +52,8 @@ Columns are then delineated as follows:
 
 ### Optional/Additional Temperature Data Point Request Calibration Sample
 Participants are not required---but are strongly encouraged---to submit predicted temperature history  corresponding to the approximate center of the weld passes, through the sample thickness.
-These predictions should be reported at one second intervals at the locations and times given in the spreadsheet provided: \href{https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Temperature/CalTask/Temperature_Calibration_Sample_Model_Locations.xlsx}{\path{\Temperature\CalTask\Temperature_Calibration_Sample_Model_Locations.xlsx}}.
-A visualization of these prediction point locations is given in figure \ref{Figure:Optional Locations}.
+These predictions should be reported at one second intervals at the locations and times given in the spreadsheet provided: [\Temperature\CalTask\Temperature_Calibration_Sample_Model_Locations.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Temperature/CalTask/Temperature_Calibration_Sample_Model_Locations.xlsx).
+The prediction point locations are visualized as the red circles in the image below.
 
 ![contour method](https://user-images.githubusercontent.com/7451908/182230834-c4c667de-a3e8-49ed-a69b-883dfd176949.jpg)
 
@@ -71,27 +71,26 @@ Measurements were taken from the flat surface to the bottom of the (deformed) bu
 
 ![deformation measurement](https://user-images.githubusercontent.com/7451908/182230977-63f29f8e-3145-4df8-a960-19b156939921.jpg)
 
-The calibration deformation data is included in \href{https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Deformation/CalTask/DeformationMapsCal.xlsx}{DeformationMapsCal.xlsx}.
+The calibration deformation data is included in [DeformationMapsCal.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Deformation/CalTask/DeformationMapsCal.xlsx).
 Column 1 gives the X value, and Column 2 gives the deformation value.
-An example of the line tracing used to calculate these deformations is included in figure \ref{Figure: line tracing}
+An example of the line tracing used to calculate these deformations is included below.
 
 ![printed part outline](https://user-images.githubusercontent.com/7451908/182231051-9872be65-3565-468d-8d6d-27b1fcafa561.jpg)
 
-When reporting your deformation calibration results, please use the original file and add a column with simulated results (Column 3 of the \href{https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Deformation/CalTask/DeformationMapsCal.xlsx}{DeformationMapsCal.xlsx} file).
+When reporting your deformation calibration results, please use the copy of the original file found in the [File Return Folder/Optional Calibration Return Files](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/File%20Return%20Folder/Optional%20Calibration%20Return%20Files).
+Predictions should be returned as the third column of [DeformationMapsCal.xlsx](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/Optional%20Calibration%20Return%20Files/DeformationMapsCal.xlsx).  
 
 ### Deformation Matching Example
 
 ## Residual Stress Data
 ### Methods
 
-Residual stress data were obtained using two key methods: \href{https://neutrons.ornl.gov/sns}{Neutron diffraction} (SNS, Vulcan beam) \cite{NDornl} and the \href{https://www.lanl.gov/contour/}{Contour method}
+Residual stress data were obtained using two key methods: [Neutron diffraction](https://neutrons.ornl.gov/sns) (SNS, Vulcan beam) \cite{NDornl} and the [Contour method](https://www.lanl.gov/contour/)
 \cite{Contref}.
 
-For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm.
-Figure \ref{Figure:NeutDiff} illustrates these data locations.
+For neutron diffraction, data were taken over three $X-Z$ planes, located at $Y={-125, 0, 125}$ in mm as visualized below.
 
 ![Neutron diffraction data location](https://user-images.githubusercontent.com/7451908/182231168-969ee513-874c-4c7c-abdd-fbea2bba40a8.jpg)
-
 
 The neutron diffraction method covers data in all three directions, but the measurements were taken through the build *and* 2mm below (Z=-2).
 SNS data was obtained using 2mm collimator with Sigma XX and ZZ measurement cube of $2 \times 5 \times 2$ mm and Sigma YY $2 \times 3 \times 2$ mm.
@@ -105,11 +104,11 @@ The stresses are volume averaged over this volume.
 Figure \ref{Figure: NDY0} shows the Neutron Diffraction derived residual stresses in the $Y=0$ plane.
 This highlights the grid measurements and rigid structure of the neutron diffraction derived data, and gives a clear comparison between the stresses in each direction.
 
-The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below. 
+The contour method covers data through the entire thickness of the plate and provides stress measurement in the YY direction, as below.
 
 ![contour method](https://user-images.githubusercontent.com/7451908/182231282-70abfa98-8f0a-47e3-a7ea-b60dde525f4b.jpg)
 
-This type of data is visualized below:
+Below is an example of visualizing residual stress measurements taken via the contour method.
 
 ![Cal_ContY0YY](https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg)
 
@@ -119,17 +118,17 @@ This type of data is visualized below:
 
 
 ### Format
-The residual stress data for the calibration task is contained in Residual Stress $\_$calibration sample.xlsx.
+The residual stress data for the calibration task is contained in Residual Stress _calibration sample.xlsx.
 
 This dataset is split into multiple spreadsheet tabs as follows:
-- \path{Calibration Central (Y=0)_ND}
-- \path{Calibration Central (Y=0)_Cont}
-- \path{Calibration left (Y=-125)_ND}
-- \path{Calibration left(Y=-125)_Cont}
-- \path{Calibration right(Y=125)_ND}
-- \path{Calibration RS Locations}
+- Calibration Central (Y=0)_ND
+- Calibration Central (Y=0)_Cont
+- Calibration left (Y=-125)_ND
+- Calibration left(Y=-125)_Cont
+- Calibration right(Y=125)_ND
+- Calibration RS Locations
 
-Here \path{ND} indicates data extracted via neutron diffraction and \path{Cont} indicates data extracted via the contour method.
+Here ND indicates data extracted via neutron diffraction and Cont indicates data extracted via the contour method.
 For the neutron diffraction data, we have the following column structure:
 
 - **Column 1, X(mm)**: Integer data, the X position in mm. Measurements were taken in intervals of 5 mm between -20 and 20mm.
@@ -147,7 +146,7 @@ For the contour method data, we have the following column structure:
 - **Column 4, Sigma YY (MPA)**: Continuous data, the measured residual stress in the Y direction, taken in megapascals.
 
 
-The final tab in the file--\path{Calibration RS Locations}--provides a template for reporting the calculated residual stress problem for the calibration problem.
+The final tab in the file--Calibration RS Locations--provides a template for reporting the calculated residual stress problem for the calibration problem.
 
 
 
@@ -159,7 +158,7 @@ The format of the file line is as follows:
 2. X-coordinate (mm) of the event
 3. Y-coordinate (mm) of the event
 4. Z-coordinate (mm) of the event
-5. Power (currently, the value is given as $\_$POWER$\_$). This value has to be replaced by the actual value used in the simulation.
+5. Power (currently, the value is given as _POWER_). This value has to be replaced by the actual value used in the simulation.
 
 For the time between the events, the location is linearly interpolated. The Power field is not interpolated and presents the value at the specified time.
 Value from the previous time event is assumed until is changed by a new event.
@@ -168,14 +167,14 @@ Power greater than zero indicates deposition and heat source, while power equal 
 
 The following files are available for visualization of the wire deposition.
 
-- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.obj: Wavefront OBJ format
-- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.mesh: Medit mesh format
+- Curlbar500Final_speed_nowipe_withpause_AB.obj: Wavefront OBJ format
+- Curlbar500Final_speed_nowipe_withpause_AB.mesh: Medit mesh format
 
 The path from the GCODE files is extruded using ellipsoidal cross section.
 These files *are not* supposed to be used for the modeling.
 
 The repository also includes visualizations of the above files in PNG format.
 
-- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.000.png
-- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.001.png
-- Curlbar500Final$\_$speed$\_$nowipe$\_$withpause$\_$AB.002.png
+- Curlbar500Final_speed_nowipe_withpause_AB.000.png
+- Curlbar500Final_speed_nowipe_withpause_AB.001.png
+- Curlbar500Final_speed_nowipe_withpause_AB.002.png
