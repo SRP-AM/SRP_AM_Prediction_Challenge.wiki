@@ -1,4 +1,4 @@
-# Calibration Problem and Setup
+
 
 **Problem Statement:** *Given all the input and output data, create a model/simulation that would match the provided results. Data to be matched are:*
 
@@ -9,8 +9,8 @@
 This will serve as a calibration for the challenge problem (see Chapter \ref{Chapter:Challenge}).
 
 
-## Geometry
-### Calibration Geometry
+# Geometry
+## Calibration Geometry
 The calibration problem geometry is known as a *curl bar*.  
 It consists of a long sheet of material with one axis significantly longer than the others.
 The purpose of this shape is to magnify the distortion in one direction and allow for direct measurements with classic shop tools.
@@ -22,29 +22,29 @@ The shape printed on a base plate is shown in the figure below:
 The location of this printed zone is symmetric with respect to the build plate.
 The entire measurement data set is provided for the computational model calibration.
 
-### Curl Bar Dimensions
+## Curl Bar Dimensions
 ![curl bar dimensions](https://user-images.githubusercontent.com/7451908/182220210-859b88ff-9372-4f32-9913-5cff81bfbe89.jpg)
 
 Approximate dimensions are shown in the figure above. 
 The printed zone (red) size is approximately $10\times 48\times 503$ mm.
 The base plate is approximately $12.70 \times 101.60 \times 600.00$ mm.
 
-### Curl Bar Coordinate System
+## Curl Bar Coordinate System
 The origin for the system geometry is located on the top center of the base plate.
 This coordinate system is visualized below:
 
 ![origin point](https://user-images.githubusercontent.com/7451908/182220299-552a2e0b-c802-41c9-bacd-81d938423179.jpg)
 ![coordinate directions](https://user-images.githubusercontent.com/7451908/182220317-a4993895-832e-40ff-b649-50ca9cc4599e.jpg)
 
-### System Geometry.
+## System Geometry.
 Below we present an overview of the system geometry.
 Note that more detailed geometry information is provided in the [CAD models repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/CalTask) (for example, the number of clamps is different).
 
 ![system geometry](https://user-images.githubusercontent.com/7451908/182220971-39a284d8-5de1-4aea-940d-1137f462ded6.jpg)
 
 
-## Materials
-###  Overview
+# Materials
+##  Overview
 
 - **Feedstock Material**:
   - Material: ER70S6 Lincoln electric wire (specifically - L59 by Lincoln nomenclature).
@@ -58,7 +58,7 @@ Note that more detailed geometry information is provided in the [CAD models repo
 - **Toe Clamping Material:** Steel
 - **Welding Blanket Material:** Carbon fiber. Specific material files [in the repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/Other/WeldBlanket.pdf).
 
-###  Literature}
+##  Literature}
 \label{Section:Literature}
 Participants are encouraged to select the material properties best suited to their analysis method.
 Here we include a non-exhaustive list of potential resources.
@@ -75,30 +75,9 @@ The first and second resources provide data for the machine used for challenge b
 9. ["Effective residual stress prediction validated with neutron diffraction method for metal large-scale additive manufacturing"](https://www.sciencedirect.com/science/article/pii/S026412752100304X) by Nycz et. al. \cite{Nycz2021}
 
 
-###  Wire and as deposited properties essentials}
+##  Wire and as deposited properties essentials}
 Table \ref{Table:Wire and AD} gives an overview of the wire and as-deposited properties.
 Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS A5.18/A5.18M.
-
-\begin{table}[h!]
-\centering
-\arrayrulecolor{white}
-\renewcommand{\arraystretch}{1.5}
-\begin{tabular}{p{5cm}| p{6cm}|p{5cm}}
-\rowcolor{teal!40!}
-**Property** & **Values** &  **Notes**\\ \hline
-\rowcolor{teal!10!} Yield Strength MPa (ksi) & 460(67) & 90\% Ar/10\% C02\\
-\rowcolor{teal!20!} Tensile Strength & 570(83) & 90\% Ar/10\% C02\\
-\rowcolor{teal!10!} Elongation \% &	25 & \\
-\rowcolor{teal!20!} Composition &	0.06-0.15\% C, 1.40-1.85\% Mn, 0.80-1.15\% Si, 0.035\% S max, 0.025\% P max, 0.50\% Cu max, 0.15\% Mo max, 0.03\% V max & \\
-\rowcolor{teal!10!} Density lb/in3 & 0.283 & \\
-\rowcolor{teal!40!} \multicolumn{3}{c}{**As printed properties}}\\ \hline
-\rowcolor{teal!10!} Yield Strength MPa & 360 ± 7 MPa	& Steady state, isotropic\\
-\rowcolor{teal!20!} Tensile Strength &	475 ± 4 MPa	& Steady state, isotropic\\
-\end{tabular}
-\caption{Wire and As Deposited Properties and Notes}
-\label{Table:Wire and AD}
-\end{table}
-
 
 
 |**Property** | **Values** | **Notes**|
@@ -118,7 +97,7 @@ Here we consider the following specific setting: SUPERARC\tr \ L-59\tr \ and AWS
 
 Note that more details on "as printed" properties can be found in "Correlation of Microstructure and Mechanical Properties of Metal Big Area Additive Manufacturing" \cite{shassere2019correlation}.
 
-###  Temperature-dependent mechanical properties}
+##  Temperature-dependent mechanical properties
 Temperature dependent true-stress/true-strain constitutive data was reported in a previously published simulation study on the same ORNL Big Area Additive Manufacturing process using the same L59 Lincoln Feed wire (ER70S7 by AWS) \cite{Nycz2021}.
 However, in that sudy, the same temperature-dependent properties appear to have been used for the printed wall, the base plate, and the table.
 
@@ -153,9 +132,9 @@ Limited Tensile Bar Data
 The team thanks Dr. Jay Caroll and Todd Huber for providing this experimental data.
 
 
-## Printing System MBAAM
+# Printing System MBAAM
 
-###  Overview:
+##  Overview:
 
 - **Equipment:** The samples were printed using ORNL’s MBAAM (Metal Big Area Additive Manufacturing)  prototype machine. MBAAM is a GMAW (MIG) based deposition process using a 6 degree of freedom robotic arm, a modified welder, and advanced software to create parts.
 - **Linear Deposition Rate (arm speed):** 16”/min
@@ -167,7 +146,7 @@ The team thanks Dr. Jay Caroll and Todd Huber for providing this experimental da
 - **Units:** This project uses units native to the hardware/software. Any conversions should be done by the participants on their own.
 
 
-###  System control modes:
+##  System control modes:
 The system can operate in **constant deposition rate** (open loop) or **compensation mode** (closed loop).
 For the latter, it adjusts its deposition rate in real time to compensate for material flow, slicing inaccuracies, temperature expansion or deformations to deliver the required geometry.
 During this project the *open loop* mode was used.
@@ -179,7 +158,7 @@ During this project the *open loop* mode was used.
 \label{Figure:vertical torch}
 \end{figure}
 
-###  Hardware:
+##  Hardware:
 - **Power Source:** Lincoln Electric Power Wave R450
 - **Torch:** Swanneck WH652T STD 22D S22645 523
 - **Torch orientation:** Vertical (see figure \ref{Figure:vertical torch}).
@@ -188,7 +167,7 @@ During this project the *open loop* mode was used.
 - **DAQ system:** NI CRIO 9035
 
 
-## Clamping and base plate
+# Clamping and base plate
 A visual of the clamping and base plate set up is included in Figure \ref{Figure:clamp base}.
 Note that this figure is not exact, and precise clamping geometry is provided in the CAD repository.
 
@@ -205,8 +184,8 @@ The repository includes the following relevant files: the models for the clamps 
 \label{Figure:clamp base}
 \end{figure}
 
-## Instrumentation
-###  Temperature
+# Instrumentation
+##  Temperature
 For temperature data, the setup had 10 thermocouples: 4 thermocouples on each long side and 1 on each short side as pictured in figure \ref{Figure:Thermo loc}.
 
 \begin{figure}[h!]
@@ -238,12 +217,12 @@ Thermal blankets cover the wires and the support plates and extend to the edge o
 \label{fig:thermal blanket}
 \end{figure}
 
-###  Power
+##  Power
 For this setup, one can assume constant power as it does not fluctuate significantly.
 For the temperature data, power was logged indirectly (via the current and voltage) at one second intervals.
 
 
-###  Deformation
+##  Deformation
 Deformations/warping were recorded after clamp release.
 A graph of the resulting curvature is provided in the repository.
 Below is an example of a deformed plate.
@@ -251,7 +230,7 @@ Below is an example of a deformed plate.
 ![warp](https://user-images.githubusercontent.com/7451908/182222199-0e1df5ed-a64a-44d2-a7ec-26043ecf3a22.jpg)
 
 
-## Slicing/Toolpath
+# Slicing/Toolpath
 For the calibration problem, the printed curl bar has four layers of even thickness.
 Each layer is approximately 2.3mm of nominal thickness (recall the approximate dimensions of the completed curl bar in figure \ref{Figure:Basic shape}).
 Each layer has 1 path of continuous deposition, called a *bead*}.
