@@ -4,24 +4,17 @@
 
 ## Geometry and Setup
 The setup for the challenge problem is *almost* identical to the calibration problem, with two key differences.
-First, the shape for the challenge problem includes a center channel (a hole) in the curl bar (see Figure \ref{Figure:Challenge shape}).
-\begin{figure}[h!]
-\centering
-\includegraphics[width=.8\textwidth]{Pictures/challenge shape.jpg}
-\caption{Shape of the challenge geometry. Key shape difference is middle hole}
-\label{Figure:Challenge shape}
-\end{figure}
+First, the shape for the challenge problem includes a center channel (a hole) in the curl bar, as below.
+
+![challenge shape](https://user-images.githubusercontent.com/7451908/182244426-7172e180-25ea-4a6a-bde6-e4fd4fd3a913.jpg)
 
 Second, the deposition pattern/toolpath for the challenge problem differs from the calibration problem.
 Here, the direction changes from layer to layer and the deposition has more than one bead.
-Note also that the deposition pattern fills along the width rather than the length of the shape, shown in Figure \ref{Figure:Challenge toolpath}.
+Note also that the deposition pattern fills along the width rather than the length of the shape.
 
-\begin{figure}[h!]
-\centering
-\includegraphics[width=\textwidth]{Pictures/challenge toolpath.jpg}
-\caption{The four layers of the print geometry for the challenge problem, with the toolpath for each layer. Layer 1 is the top, layer 4 is the bottom.  Yellow indicates the starting point of the toolpath for each layer.}
-\label{Figure:Challenge toolpath}
-\end{figure}
+![challenge toolpath](https://user-images.githubusercontent.com/7451908/182244551-8bf11ae8-649f-4f15-89db-cd54a07dacb0.jpg)
+
+Above, see the four layers of the print geometry for the challenge problem, with the toolpath for each layer. Layer 1 is the top, layer 4 is the bottom.  Yellow indicates the starting point of the toolpath for each layer.
 
 The external dimensions, origin, welding parameters are all exactly the same as in the calibration setting.
 The exact details for the challenge problem setup are provided in the [CAD files in the repository](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/tree/main/CAD/ChallTask).
