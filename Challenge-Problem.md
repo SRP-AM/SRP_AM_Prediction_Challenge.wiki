@@ -4,13 +4,13 @@
 The setup for the challenge problem is *almost* identical to the calibration problem, with two key differences.
 First, the shape for the challenge problem includes a center channel (a hole) in the curl bar, as below.
 
-![challenge shape](https://user-images.githubusercontent.com/7451908/182244426-7172e180-25ea-4a6a-bde6-e4fd4fd3a913.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182244426-7172e180-25ea-4a6a-bde6-e4fd4fd3a913.jpg width="600">
 
 Second, the deposition pattern/toolpath for the challenge problem differs from the calibration problem.
 Here, the direction changes from layer to layer and the deposition has more than one bead.
 Note also that the deposition pattern fills along the width rather than the length of the shape.
 
-![challenge toolpath](https://user-images.githubusercontent.com/7451908/182244551-8bf11ae8-649f-4f15-89db-cd54a07dacb0.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182244551-8bf11ae8-649f-4f15-89db-cd54a07dacb0.jpg width="800">
 
 Above, see the four layers of the print geometry for the challenge problem, with the toolpath for each layer. Layer 1 is the top, layer 4 is the bottom.  Yellow indicates the starting point of the toolpath for each layer.
 
@@ -44,7 +44,7 @@ As with the calibration problem, challenge participants will compute temperature
 Again, the optional temperature request is to calculate the temperature history (at 1 second intervals) corresponding to the approximate center of the weld pass through the sample thickness.
 The figure below serves as a visual for this additional request for the challenge problem.
 
-![challenge mid plane](https://user-images.githubusercontent.com/7451908/182247554-3b4782b5-0bc8-452a-9693-c67530d23add.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182247554-3b4782b5-0bc8-452a-9693-c67530d23add.jpg width="1000">
 
 As always, use the provided [template files](https://github.com/SRP-AM/SRP_AM_Prediction_Challenge/blob/main/File%20Return%20Folder/CHAL-4_TempRemoved_nodate_nospikeTemperature%26SysData.xlsx) to submit your predictions.
 
@@ -60,8 +60,8 @@ The vertical lines in the Y-plane are given at $X=0, X=10, X=20$ and the horizon
 These lines go through the entire width and thickness, as in the visualizations below.
 In these figures the seven section lines are numbered as follows: Line 1: X=0, Line 2: X=10, Line 3: X=20, Line 4: Z=7, Line 5: Z=1, Line 6: Z=-2, Line 7: Z=-12.
 
-![Y0 Stress Lines](https://user-images.githubusercontent.com/7451908/182244798-afddecda-946d-4354-9f84-4049aa2e25a7.jpg)
-![Y125 Stress Lines](https://user-images.githubusercontent.com/7451908/182244810-ff8cf518-ae50-4886-ae87-f573f6f37119.jpg)
+<img src=https://user-images.githubusercontent.com/7451908/182244798-afddecda-946d-4354-9f84-4049aa2e25a7.jpg width="600">
+<img src=https://user-images.githubusercontent.com/7451908/182244810-ff8cf518-ae50-4886-ae87-f573f6f37119.jpg width="600">
 
 For this challenge task, the resolution (number of reported points through the width or thickness) is up to the participant.
 A complete data matrix may be submitted, however, only these specific lines in the $Y=0, Y=125$ planes, in three stress directions (XX, YY, ZZ) will be evaluated.
