@@ -1,5 +1,3 @@
-# Introduction
-
 Thank you for participating in the 2022 SRP Additive Manufacturing Prediction Challenge!
 The purpose of this exercise is to: (a) compare methodologies for predicting transient temperature, residual stress and distortion of large metallic additively manufactured structures, and (b) identify methodologies that appear to be most predictive. This exercise intends to evaluate the state-of-health in computational mechanics prediction, identify areas of weakness for further development, and foster relationships in the mechanics community--with a specific focus on additive manufacturing.
 
@@ -14,7 +12,7 @@ Details are provided in this wiki regarding the calibration problem and challeng
 Throughout this wiki and in the corresponding data, temperature is measured with in-situ thermocouple measurements.
 Residual stresses are measured with two techniques: neutron diffraction at ORNL and mechanical methods by UC Davis.
 
-## Important Deadlines
+# Important Deadlines
 The following dates and deadlines are in effect:
 
 - Challenge Release: August 1, 2022
@@ -24,7 +22,7 @@ The following dates and deadlines are in effect:
 
 
 
-## Ethics
+# Ethics
 Detailed material property data has been included in the challenge; including chemistry certifications, hardness measurements, and tensile behavior.
 By participating in the SRP Additive Manufacturing Prediction Challenge, all participants agree that they will not perform any mechanical experiments for the purpose of calibrating or validating their models.
 IN ADDITION TO THE MATERIAL PROPERTY DATA PROVIDED, YOU ARE WELCOME TO USE ANY EXISTING PUBLISHED INFORMATION.  PLEASE KEEP TRACK OF WHICH ADDITIONAL DATA YOU DRAW FROM, IF ANY.
