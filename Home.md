@@ -1,6 +1,6 @@
 # Introduction
 
-Thank you for participating in the 2022 SRP Additive Manufacturing Challenge!
+Thank you for participating in the 2022 SRP Additive Manufacturing Prediction Challenge!
 The purpose of this exercise is to: (a) compare methodologies for predicting transient temperature, residual stress and distortion of large metallic additively manufactured structures, and (b) identify methodologies that appear to be most predictive. This exercise intends to evaluate the state-of-health in computational mechanics prediction, identify areas of weakness for further development, and foster relationships in the mechanics community--with a specific focus on additive manufacturing.
 
 In this exercise, participants are asked to predict the temperature history, residual stress and distortion of an additively manufactured metal part with relatively simple geometry.
