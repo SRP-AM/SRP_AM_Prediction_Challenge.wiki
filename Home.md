@@ -23,7 +23,7 @@ The following dates and deadlines are in effect:
 # Outcomes
 A summary article comparing predictive methods and outcomes will be compiled and published in a relevant archivable journal.
 Depending on challenge participation, we expect this article to appear with participants' companion papers in a special issue. 
-The challenge will conclude with a session at a relevant additive manufacturing conference (such as SSFS), which will be posted here when determined. 
+The challenge will conclude with a session at a relevant additive manufacturing conference (such as SSFS); details will be posted here at a closer date. 
 
 # Ethics
 Detailed material property data has been included in the challenge; including chemistry certifications, hardness measurements, and tensile behavior.
