@@ -21,7 +21,7 @@ The following dates and deadlines are in effect:
 - Experimental "true" results available to all participants: March 31, 2023
 
 # Outcomes
-A summary article comparing predictive methods and outcomes will be compiled and published in a relevant archivable journal.
+Challenge submissions will be compiled and published in a summary article comparing predictive methods and outcomes in a relevant archivable journal.
 Depending on challenge participation, we expect this article to appear with participants' companion papers in a special issue. 
 The challenge will conclude with a session at a relevant additive manufacturing conference (such as SSFS); details will be posted here at a closer date. 
 
