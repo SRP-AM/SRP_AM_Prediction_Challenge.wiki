@@ -129,7 +129,9 @@ The contour method covers data through the entire thickness of the plate and pro
 
 Below is an example of visualizing residual stress measurements taken via the contour method.
 
-<img src=https://user-images.githubusercontent.com/7451908/182231344-9f950d3d-3816-46a0-a7e1-c5b245fc8e3b.jpg width="500">
+<img src=https://user-images.githubusercontent.com/7451908/182477742-626103d4-0920-45d5-8a17-bf97bfa0d746.png width="600">
+
+
 
 For the contour method data, we have the following column structure:
 
