@@ -16,9 +16,9 @@ Residual stresses are measured with two techniques: neutron diffraction at ORNL 
 The following dates and deadlines are in effect:
 
 - Challenge Release: August 1, 2022
-- Submission of all challenge concerns or questions about data: October 31, 2022
-- Predictions Due: December 1, 2022 (4 months after challenge was issued)
-- Experimental "true" results available to all participants: March 31, 2023
+- Submission of all challenge concerns or questions about data: ~~October 31, 2022~~ January 31, 2023
+- Predictions Due: ~~December 1, 2022~~ **Deadline Extended to March 1, 2023**
+- Experimental "true" results available to all participants: ~~March 31, 2023~~ May 31, 2023
 
 # Outcomes
 Challenge submissions will be compiled and published in a summary article comparing predictive methods and outcomes in a relevant archivable journal.
